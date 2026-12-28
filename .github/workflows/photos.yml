@@ -1,0 +1,23 @@
+name: Get photos
+on:
+  workflow_dispatch:
+  push:
+    paths: [photo-kit.zip, skip.txt, .github/workflows/photos.yml]
+permissions:
+  contents: write
+jobs:
+  photos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install pillow
+      - run: unzip -q photo-kit.zip -d "$RUNNER_TEMP"
+      - run: python -u "$RUNNER_TEMP/kit/make.py"
+      - run: |
+          git config user.name "photo-kit"
+          git config user.email "photo-kit@users.noreply.github.com"
+          git add -A photos foods.txt CREDITS.md preview-*.jpg
+          git commit -m "Update food photos" || exit 0
+          git pull --rebase
+          git push
