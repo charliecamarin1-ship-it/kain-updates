@@ -1,0 +1,403 @@
+
+
+// ---- added by the photo kit, do not edit below ----
+
+#rice|Rice & bread
+White rice, cooked|1 cup|205|45|4|0.4|kanin sinaing|white-rice-1488.jpg
+White rice, half cup|1/2 cup|103|22|2|0.2|kanin|white-rice-1488.jpg
+Brown rice, cooked|1 cup|216|45|5|1.8|kanin|brown-rice-2422.jpg
+Red rice, cooked|1 cup|216|45|5|1.8|kanin|red-rice-3006.jpg
+Garlic fried rice|1 cup|290|45|5|10|sinangag|sinangag-6296.jpg
+Plain lugaw|1 bowl|150|32|3|1|porridge congee|lugaw-4322.jpg
+Arroz caldo|1 bowl|280|38|16|7|lugaw chicken porridge|arroz-caldo-1919.jpg
+Goto|1 bowl|270|36|15|7|lugaw tripe porridge|goto-3846.jpg
+Champorado|1 bowl|270|54|5|4|chocolate rice porridge tuyo|champorado-5312.jpg
+Pandesal|1 piece, 30 g|90|16|3|1.5|bread tinapay|pandesal-2176.jpg
+White bread|1 slice|75|14|2.5|1|loaf tasty tinapay|white-bread-1858.jpg
+Wheat bread|1 slice|75|13|3.5|1|tinapay|wheat-bread-5493.jpg
+Pan de coco|1 piece|180|30|4|5|tinapay|pan-de-coco-1831.jpg
+Monay|1 piece|210|40|6|3|tinapay|monay-3712.jpg
+Pancake|1 piece, medium|175|22|5|7.5|hotcake|pancake-6152.jpg
+Corn flakes with milk|1 bowl|230|38|9|5|cereal|corn-flakes-3717.jpg
+
+#shirataki|Shirataki rice
+Shirataki noodles, wet|1 pack, 200 g|20|6|0|0|konjac|shirataki-noodles-2006.jpg
+
+#black|Black rice
+Black rice, cooked|100 g cooked|150|32|3.6|1.3|kanin itim|black-rice-2800.jpg
+Black rice, cooked, 1 cup|1 cup, about 170 g cooked|255|54|6|2.2|kanin itim|black-rice-2800.jpg
+Black rice, uncooked|100 g dry|356|75.6|8.9|3.3|kanin itim bigas|black-rice-raw-1705.jpg
+Balatinaw heirloom black rice|100 g cooked, estimate|150|32|3.6|1.3|cordillera mountain province balatinao|black-rice-2800.jpg
+Ominio heirloom black rice|100 g cooked, estimate|150|32|3.6|1.3|cordillera mountain province sticky|black-rice-2800.jpg
+Thai black jasmine rice|100 g cooked, estimate|150|32|3.6|1.3||black-rice-2800.jpg
+Jordan Farms black rice, cooked|1 cup|160|34|5|2||black-rice-2800.jpg
+Jordan Farms black rice, uncooked|1/4 cup dry|150|32|4|1||black-rice-raw-1705.jpg
+Black rice champorado|1 bowl|300|60|6|4|chocolate porridge|champorado-5312.jpg
+
+#breakfast|Silog & eggs
+Tapsilog|1 plate|760|72|38|35|beef tapa sinangag itlog|tapsilog-6247.jpg
+Boiled egg|1 egg|72|0.4|6.3|5|itlog nilaga|boiled-egg-2241.jpg
+Fried egg|1 egg|90|0.4|6.3|7|itlog sunny side up|fried-egg-1688.jpg
+Scrambled egg|1 egg|100|1|7|7.5|itlog|scrambled-egg-2064.jpg
+Salted egg|1 egg|130|2|9|9.5|itlog maalat|salted-egg-1577.jpg
+Balut|1 egg|188|5|14|12|duck egg|balut-1634.jpg
+Kwek-kwek|3 pieces|190|14|9|11|quail egg orange street food|kwek-kwek-4834.jpg
+Beef tapa|1 serving, 85 g|220|8|24|10||tapa-6247.jpg
+Pork tocino|1 serving, 85 g|250|16|17|13||tocino-1429.jpg
+Longganisa, hamonado|2 links|290|12|13|21|sausage|longganisa-1740.jpg
+Longganisa, garlic|2 links|280|4|14|23|vigan lucban sausage|longganisa-1740.jpg
+Spam or luncheon meat|2 slices|180|2|7|16|maling|spam-3672.jpg
+Bacon|2 strips|90|0.3|6|7||bacon-1801.jpg
+
+#chicken|Chicken
+Chicken adobo|1 serving, 150 g|300|5|27|19|adobong manok ulam|chicken-adobo-1823.jpg
+Tinolang manok|1 bowl|250|9|26|12|tinola ginger soup papaya ulam|tinola-2181.jpg
+Fried chicken, home style|1 leg and thigh|380|11|30|24|pritong manok ulam|fried-chicken-2382.jpg
+Chicken inasal|1 leg and thigh|330|5|33|20|grilled manok ulam|chicken-inasal-5089.jpg
+Lechon manok|1/4 chicken|380|4|42|22|roast manok ulam|lechon-manok-3586.jpg
+Chicken afritada|1 cup|290|14|24|15|manok tomato ulam|afritada-7216.jpg
+Chicken curry, Filipino|1 cup|330|14|23|20|manok gata ulam|chicken-curry-4035.jpg
+Chicken menudo|1 cup|290|15|23|15|manok ulam|menudo-3859.jpg
+Chicken kaldereta|1 cup|340|14|25|20|manok ulam|caldereta-2804.jpg
+Chicken sopas|1 bowl|270|28|14|11|macaroni soup|sopas-6192.jpg
+Chicken sisig|1 cup|360|6|29|24|manok|sisig-3436.jpg
+Isaw ng manok|1 stick|75|1|7|4.5|intestine street food ihaw|isaw-2377.jpg
+Adidas|1 stick|90|1|8|6|chicken feet street food ihaw|adidas-2613.jpg
+
+#pork|Pork
+Pork adobo|1 serving, 150 g|410|5|24|33|adobong baboy ulam|pork-adobo-1823.jpg
+Sinigang na baboy|1 bowl|350|13|22|23|pork tamarind soup ulam|sinigang-3128.jpg
+Pork sisig|1 cup|480|5|28|39|baboy ulam|sisig-3436.jpg
+Lechon kawali|1 serving, 100 g|480|3|22|42|crispy pork belly baboy ulam|lechon-kawali-2043.jpg
+Lechon baboy|1 serving, 100 g|400|1|24|33|roast pig ulam|lechon-3758.jpg
+Crispy pata|1 serving, 150 g|520|3|37|40|pork knuckle baboy ulam|crispy-pata-2309.jpg
+Bagnet|1 serving, 100 g|500|1|24|44|crispy pork ulam|bagnet-6185.jpg
+Inihaw na liempo|1 serving, 120 g|440|5|25|35|grilled pork belly baboy ulam|liempo-8101.jpg
+Pork barbecue stick|1 stick|160|8|11|9.5|bbq ihaw baboy|bbq-5542.jpg
+Pork menudo|1 cup|330|15|20|21|baboy ulam|menudo-3859.jpg
+Pork afritada|1 cup|330|14|21|21|baboy ulam|afritada-7216.jpg
+Bicol express|1 cup|460|8|20|39|baboy gata sili ulam|bicol-express-2076.jpg
+Dinuguan|1 cup|320|5|25|22|pork blood stew ulam|dinuguan-2431.jpg
+Pork igado|1 cup|310|9|27|18|liver baboy ulam|igado-6040.jpg
+Pork binagoongan|1 cup|430|7|23|34|bagoong baboy ulam|binagoongan-4523.jpg
+Pork nilaga|1 bowl|320|16|22|19|nilagang baboy soup ulam|nilaga-2805.jpg
+Pork giniling|1 cup|320|12|21|21|ground pork picadillo ulam|giniling-2512.jpg
+Embutido|2 slices|230|10|13|15|meatloaf|embutido-3843.jpg
+Lumpiang shanghai|3 pieces|210|13|8|14|spring roll|shanghai-3743.jpg
+Pork tonkatsu|1 piece|400|20|27|24|breaded porkchop baboy|tonkatsu-4265.jpg
+Pork humba|1 cup|460|18|22|33|sweet braised pork baboy ulam|humba-2572.jpg
+Pata tim|1 serving, 150 g|420|14|28|28|braised pork baboy ulam|pata-tim-6650.jpg
+Paksiw na lechon|1 cup|430|14|24|31|baboy ulam|paksiw-lechon-4759.jpg
+Tokwa't baboy|1 cup|330|7|22|24|tofu pork|tokwat-baboy-2097.jpg
+Chicharon baboy|1 oz, 28 g|155|0|17|9|pork rinds chicharrón|chicharon-5433.jpg
+Betamax|1 stick|50|1|9|1|pork blood street food ihaw|betamax-4865.jpg
+Isaw ng baboy|1 stick|95|1|7|7|intestine street food ihaw|isaw-2377.jpg
+
+#beef|Beef
+Bulalo|1 bowl|390|14|30|24|beef shank soup baka ulam|bulalo-1256.jpg
+Nilagang baka|1 bowl|330|16|28|17|beef soup ulam|nilaga-2805.jpg
+Kare-kare|1 cup|440|14|28|31|oxtail peanut ulam baka|kare-kare-1512.jpg
+Beef caldereta|1 cup|390|14|28|25|kaldereta baka ulam|caldereta-2804.jpg
+Beef mechado|1 cup|360|14|28|21|mitsado baka ulam|mechado-2063.jpg
+Bistek Tagalog|1 serving, 120 g|310|8|28|18|beef steak onion baka ulam|bistek-2695.jpg
+Beef pochero|1 cup|350|22|24|18|putsero baka ulam|pochero-1585.jpg
+Beef papaitan|1 bowl|230|5|25|12|kambing goat baka ulam|papaitan-1838.jpg
+Beef giniling|1 cup|310|12|24|18|ground beef baka ulam|giniling-2512.jpg
+Beef sinigang|1 bowl|310|13|26|17|baka ulam|sinigang-3128.jpg
+Beef shawarma|1 wrap|420|38|21|20|pita|shawarma-1711.jpg
+Kalderetang kambing|1 cup|320|13|29|17|goat ulam|caldereta-2804.jpg
+
+#seafood|Fish & seafood
+Fried bangus|1 serving, 100 g|270|3|24|18|milkfish isda ulam|fried-bangus-4957.jpg
+Daing na bangus|1/2 fish|330|3|32|21|milkfish isda ulam|daing-bangus-2882.jpg
+Inihaw na bangus|1/2 fish|300|5|33|16|grilled milkfish isda ulam|grilled-bangus-2425.jpg
+Relyenong bangus|1 serving, 120 g|280|12|21|16|milkfish isda ulam|relyeno-2383.jpg
+Fried tilapia|1 medium fish|230|2|30|11|isda ulam prito|fried-tilapia-5399.jpg
+Inihaw na tilapia|1 medium fish|180|2|34|4|grilled isda ulam|grilled-tilapia-3613.jpg
+Paksiw na isda|1 serving|170|3|24|7|vinegar fish ulam|paksiw-3790.jpg
+Escabeche|1 serving|290|17|26|13|sweet sour fish isda ulam|escabeche-3757.jpg
+Adobong pusit|1 cup|220|7|26|9|squid ulam|adobong-pusit-4647.jpg
+Calamares|1 cup|290|18|20|15|fried squid pusit|calamares-8760.jpg
+Ginataang hipon|1 cup|300|8|25|19|shrimp coconut ulam|ginataang-hipon-5830.jpg
+Tahong, steamed|1 cup shelled|170|7|24|4.5|mussels|tahong-5031.jpg
+Kinilaw na isda|1 cup|170|7|27|4|raw fish ceviche tanigue|kinilaw-3492.jpg
+Tuyo|2 pieces|60|0|10|2|dried fish|tuyo-2203.jpg
+Daing or tinapa|1 piece|150|0|22|7|smoked dried fish|daing-2203.jpg
+
+#noodles|Noodles & pasta
+Pancit canton|1 cup|270|34|11|10|noodles|pancit-canton-3404.jpg
+Pancit malabon|1 plate|470|65|18|15|noodles|malabon-2380.jpg
+Pancit habhab|1 cup|260|35|10|9|lucban noodles|habhab-5668.jpg
+Lomi|1 bowl|390|45|19|15|batangas noodles soup|lomi-2043.jpg
+Batchoy|1 bowl|430|44|24|18|la paz noodles soup|batchoy-2416.jpg
+Beef mami|1 bowl|350|42|20|11|noodles soup|mami-1309.jpg
+Chicken mami|1 bowl|320|42|19|8|noodles soup manok|mami-1309.jpg
+Sotanghon soup|1 bowl|240|30|13|7.5|glass noodles|sotanghon-soup-2998.jpg
+Filipino spaghetti|1 cup|330|46|12|11|sweet style pasta|filipino-spaghetti-2780.jpg
+Carbonara, creamy|1 cup|430|42|14|23|pasta|carbonara-6670.jpg
+Baked macaroni|1 cup|400|42|17|18|pasta|baked-mac-4528.jpg
+Lasagna|1 slice|380|32|20|19|pasta|lasagna-2625.jpg
+
+#veg|Vegetables
+Pinakbet|1 cup|140|14|7|6.5|gulay ulam|pinakbet-2938.jpg
+Chopsuey|1 cup|160|14|10|7.5|gulay ulam|chopsuey-2520.jpg
+Ginisang monggo|1 cup|230|30|14|6|munggo mung beans gulay ulam|monggo-4012.jpg
+Ginisang ampalaya with egg|1 cup|140|8|7|9|bitter gourd gulay ulam|ampalaya-3375.jpg
+Ginataang kalabasa at sitaw|1 cup|230|18|6|16|squash coconut gulay ulam|kalabasa-sitaw-264.jpg
+Ginataang langka|1 cup|220|17|5|15|jackfruit gulay ulam|ginataang-langka-2337.jpg
+Laing|1/2 cup|200|9|6|16|taro leaves gata gulay ulam|laing-2639.jpg
+Dinengdeng|1 cup|70|10|5|1.5|inabraw gulay ulam|dinengdeng-2643.jpg
+Tortang talong|1 piece|200|8|8|15|eggplant omelette gulay ulam|tortang-talong-1829.jpg
+Ensaladang talong|1 cup|60|13|2|0.5|eggplant salad gulay|ensaladang-talong-4105.jpg
+Lumpiang gulay, fried|1 piece|160|17|4|8.5|togue vegetable roll|lumpiang-gulay-2368.jpg
+Lumpiang hubad|1 cup|150|15|6|7.5|gulay|lumpiang-hubad-3093.jpg
+Gising-gising|1 cup|250|11|9|20|sigarilyas gata gulay ulam|gising-gising-2176.jpg
+Tofu, plain|100 g|80|2|9|4.5|tokwa|tofu-3994.jpg
+Atchara|1/4 cup|50|12|0.4|0.1|pickled papaya|atchara-1385.jpg
+Corn on the cob|1 medium|100|21|3.5|1.5|mais nilaga|corn-2466.jpg
+Okra, boiled|1 cup|35|7|3|0.3|gulay|okra-2650.jpg
+Cauliflower, steamed|1 cup|29|5|2|0.6|gulay|cauliflower-1925.jpg
+Carrots, raw|1 medium|25|6|0.6|0.1|gulay karot|carrots-3821.jpg
+Cucumber|1 cup|16|4|0.7|0.1|pipino gulay|cucumber-1925.jpg
+Tomato|1 medium|22|5|1|0.2|kamatis gulay|tomato-1676.jpg
+Lettuce|1 cup|6|1|0.5|0.1|litsugas gulay|lettuce-2716.jpg
+Singkamas|1 cup|46|11|1|0.1|jicama turnip|singkamas-3574.jpg
+Caesar salad with dressing|1 bowl|330|14|9|27|gulay|caesar-2112.jpg
+
+#fruit|Fruit
+Banana, latundan|1 small|75|19|1|0.2|saging|latundan-2852.jpg
+Banana, saba, boiled|1 piece|110|28|1|0.2|saging nilaga|saba-2289.jpg
+Mango, ripe|1 medium, flesh|200|50|3|1.3|mangga|mango-3538.jpg
+Papaya|1 cup|62|16|0.7|0.4||papaya-3298.jpg
+Pineapple|1 cup|82|22|0.9|0.2|pinya|pineapple-1219.jpg
+Watermelon|1 cup|46|11|0.9|0.2|pakwan|watermelon-5479.jpg
+Melon|1 cup|54|13|1.3|0.3|cantaloupe|melon-3034.jpg
+Orange|1 medium|62|15|1.2|0.2|dalandan kahel|orange-3653.jpg
+Ponkan|1 medium|50|13|0.8|0.3|mandarin kiat|ponkan-2872.jpg
+Pomelo|1 cup|72|18|1.4|0.1|suha|pomelo-2015.jpg
+Grapes|1 cup|104|27|1|0.2|ubas|grapes-3455.jpg
+Guava|1 medium|37|8|1.4|0.5|bayabas|guava-2361.jpg
+Avocado|1/2 fruit|160|9|2|15|abokado|avocado-2950.jpg
+Lanzones|10 pieces|60|15|1|0.2||lanzones-2745.jpg
+Mangosteen|2 pieces|55|13|0.4|0.4||mangosteen-3066.jpg
+Durian|1/2 cup|180|33|2|6.5||durian-2208.jpg
+Langka, ripe|1 cup|157|38|3|1|jackfruit|langka-2270.jpg
+Chico|1 medium|140|34|0.7|1.9|sapodilla|chico-7918.jpg
+Guyabano|1 cup|148|38|2|0.7|soursop|guyabano-2379.jpg
+Santol|1 medium|60|15|0.5|0.3||santol-4819.jpg
+Dragon fruit|1 cup|100|22|2|0.7|pitaya|dragon-fruit-3083.jpg
+Strawberries|1 cup|49|12|1|0.5||strawberries-5294.jpg
+
+#fast|Fast food
+Jollibee Yumburger|1 burger, US recipe|360|30|13|21|yum burger|yumburger-2412.jpg
+Jollibee Jolly Crispy Fries, regular|1 US regular|340|41|4|18|french fries|fries-1848.jpg
+Jollibee Peach Mango Pie|1 piece|270|40|3|11||peach-mango-4200.jpg
+McDo Chicken McDo|1 piece, no rice|300|11|22|18|mcdonalds fried chicken|fried-chicken-2382.jpg
+McDo Burger McDo|1 burger|320|31|13|16|mcdonalds hamburger|burger-2034.jpg
+McDo Cheeseburger|1 burger|300|31|15|13|mcdonalds|cheeseburger-2045.jpg
+McDo McChicken|1 burger|390|42|15|18|mcdonalds chicken sandwich|mcchicken-2841.jpg
+McDo Big Mac|1 burger|510|42|26|26|mcdonalds|big-mac-1392.jpg
+McDo Quarter Pounder with Cheese|1 burger|520|42|30|26|mcdonalds|quarter-pounder-5720.jpg
+McDo McNuggets, 6 pc|6 pieces|320|20|17|19|mcdonalds chicken|mcnuggets-3386.jpg
+McDo fries, regular|1 regular|210|27|3|10|mcdonalds french|fries-1848.jpg
+McDo fries, medium|1 medium|310|40|4|15|mcdonalds french|fries-1848.jpg
+McDo fries, large|1 large|490|62|6|24|mcdonalds french|fries-1848.jpg
+McDo Sausage McMuffin with Egg|1 sandwich|430|29|20|26|mcdonalds breakfast|mcmuffin-2207.jpg
+McDo McFlurry Oreo|1 regular|340|52|8|11|mcdonalds ice cream|mcflurry-4366.jpg
+Mang Inasal chicken paa with rice|1 meal, 1 cup rice|560|50|38|22|inasal leg pm1|chicken-inasal-5089.jpg
+Mang Inasal chicken pecho with rice|1 meal, 1 cup rice|570|50|45|20|inasal breast pm2|chicken-inasal-5089.jpg
+Mang Inasal pork barbecue|1 stick|165|8|13|9|bbq|bbq-5542.jpg
+Mang Inasal extra rice|1 cup|205|45|4|0.4|unli rice|white-rice-1488.jpg
+Mang Inasal halo-halo|1 small|330|60|6|7||halo-halo-1630.jpg
+Chowking chicken|1 piece|216|7|18|13|fried|fried-chicken-2382.jpg
+Chowking siopao|1 piece|386|58|14|11|asado bola|siopao-4622.jpg
+Chowking siomai, 4 pc|4 pieces|210|12|12|12.5|pork dumpling|siomai-3862.jpg
+Chowking beef wonton noodles|1 bowl|390|46|20|14|mami|wonton-noodles-3623.jpg
+Chowking halo-halo|1 regular|400|72|8|9||halo-halo-1630.jpg
+KFC Original Recipe, drumstick|1 piece|130|4|12|8|chicken|fried-chicken-2382.jpg
+KFC Original Recipe, thigh|1 piece|280|8|19|19|chicken|fried-chicken-2382.jpg
+KFC chicken breast|1 piece|390|11|39|21||fried-chicken-2382.jpg
+KFC mashed potato with gravy|1 regular|120|19|2|4||mashed-potato-3260.jpg
+Pizza, pepperoni|1 slice, medium|290|32|13|12|pizza hut dominos shakeys|pepperoni-1743.jpg
+Burger King Whopper|1 burger|660|49|28|40||whopper-4421.jpg
+Burger King Whopper Jr|1 burger|330|30|15|17||whopper-4421.jpg
+Angel's Burger classic|1 burger, estimate|280|32|11|12|street|burger-2034.jpg
+Minute Burger or street burger|1 burger, estimate|280|32|11|12||burger-2034.jpg
+Dunkin' glazed donut|1 piece|260|31|4|14|doughnut|glazed-donut-6110.jpg
+Krispy Kreme Original Glazed|1 piece|190|22|3|11|donut|glazed-donut-6110.jpg
+
+#chinese|Chinese
+Yang chow fried rice|1 cup|290|42|9|9.5|yangchow chinese kanin|yangchow-5349.jpg
+Sweet and sour pork|1 cup|380|32|20|19|chinese ulam baboy|sweet-sour-pork-2633.jpg
+Lemon chicken|1 cup|370|28|25|18|chinese ulam manok|lemon-chicken-2041.jpg
+Kung pao chicken|1 cup|330|14|27|19|chinese ulam manok|kung-pao-2459.jpg
+Orange chicken|1 cup|420|40|22|19|chinese ulam manok|orange-chicken-4670.jpg
+Beef hofan|1 plate|560|70|24|20|chinese noodles hor fun|beef-hofan-2005.jpg
+Mapo tofu|1 cup|250|9|17|16|chinese tokwa|mapo-tofu-2066.jpg
+Peking duck with wrap|2 pieces|260|18|13|15|chinese itik|peking-duck-2324.jpg
+Roast duck|1 serving, 100 g|330|1|19|28|chinese itik pato|roast-duck-3552.jpg
+Soy chicken|1 serving, 150 g|310|4|33|18|chinese manok|soy-chicken-2378.jpg
+Hainanese chicken rice|1 plate|620|72|34|22|chinese manok|hainanese-2861.jpg
+Pork asado, Chinese|1 serving, 100 g|270|14|24|13|char siu baboy|char-siu-1528.jpg
+Asado rice|1 plate|580|78|30|16|char siu baboy|char-siu-rice-4114.jpg
+Hot and sour soup|1 bowl|160|15|10|6.5|chinese|hot-sour-soup-2709.jpg
+Wonton soup|1 bowl|210|20|13|8.5|chinese dumpling|wonton-2752.jpg
+Wonton noodle soup|1 bowl|380|50|20|11|chinese mami|wonton-noodles-3623.jpg
+Hakaw|4 pieces|160|20|9|4.5|shrimp dumpling har gow dimsum|hakaw-3111.jpg
+Beancurd roll|3 pieces|230|12|13|14.5|dimsum tofu skin|beancurd-roll-1980.jpg
+Spareribs with tausi|1 plate|290|6|19|21|dimsum black bean|tausi-ribs-4151.jpg
+Xiao long bao|4 pieces|240|24|11|11|soup dumpling dimsum|xiaolongbao-4314.jpg
+Radish cake|3 pieces|210|28|4|9|dimsum labanos|radish-cake-8966.jpg
+Machang|1 piece|480|62|15|19|sticky rice dumpling|machang-1450.jpg
+Mantou, fried|3 pieces|290|42|6|11|cuapao bun|mantou-2450.jpg
+Cuapao|1 piece|350|38|15|15|pork bun|cuapao-4342.jpg
+Mooncake|1/4 piece|200|28|3|8.5|hopia|mooncake-3467.jpg
+Egg tart|1 piece|220|23|4|12.5|dimsum|egg-tart-7105.jpg
+
+#japanese|Japanese
+Chicken teriyaki with rice|1 plate|620|80|36|16|japanese manok|teriyaki-4549.jpg
+Beef gyudon|1 bowl|680|84|28|26|japanese rice baka yoshinoya|gyudon-1778.jpg
+Katsudon|1 bowl|820|92|35|34|japanese pork rice|katsudon-1827.jpg
+Chicken katsu curry|1 plate|860|100|34|35|japanese rice manok|katsu-curry-2675.jpg
+Oyakodon|1 bowl|640|80|33|20|japanese chicken egg rice|oyakodon-1824.jpg
+Pork ramen, tonkotsu|1 bowl|650|64|30|30|japanese noodles|tonkotsu-ramen-2147.jpg
+Yakisoba|1 plate|520|66|19|20|japanese noodles|yakisoba-1834.jpg
+Ebi tempura|3 pieces|230|17|12|12.5|japanese shrimp hipon|tempura-1672.jpg
+California maki|8 pieces|300|44|8|9.5|japanese sushi roll|california-roll-3066.jpg
+Salmon nigiri sushi|2 pieces|120|15|7|3.5|japanese|salmon-nigiri-2770.jpg
+Tuna sashimi|5 pieces|130|0|29|1|japanese|tuna-sashimi-2770.jpg
+Takoyaki|6 pieces|310|34|11|14.5|japanese octopus ball|takoyaki-1967.jpg
+Okonomiyaki|1 piece|540|50|23|27|japanese pancake|okonomiyaki-2148.jpg
+Bento box|1 box|750|92|32|28|japanese|bento-3655.jpg
+Miso soup|1 bowl|45|5|3|1.5|japanese|miso-soup-1849.jpg
+Onigiri|1 piece|180|37|4|1.5|japanese rice ball|onigiri-6901.jpg
+Karaage|5 pieces|330|15|23|20|japanese fried chicken|karaage-2429.jpg
+
+#korean|Korean
+Samgyupsal, pork belly|1 serving, 150 g|580|0|32|50|korean baboy samgyeopsal|samgyupsal-2336.jpg
+Bulgogi|1 cup|320|16|28|16|korean baka beef|bulgogi-1604.jpg
+Bibimbap|1 bowl|600|82|26|18|korean rice|bibimbap-2305.jpg
+Kimbap|8 pieces|350|52|11|11|korean gimbap roll|gimbap-2264.jpg
+Tteokbokki|1 cup|330|66|7|4|korean rice cake|tteokbokki-1760.jpg
+Japchae|1 cup|280|44|7|8.5|korean noodles|japchae-5193.jpg
+Jajangmyeon|1 bowl|680|100|22|21|korean black bean noodles|jajangmyeon-1948.jpg
+Korean fried chicken, yangnyeom|4 pieces|520|34|32|28.5|korean manok|yangnyeom-3542.jpg
+Kimchi|1/2 cup|18|3|1|0.4|korean gulay|kimchi-2215.jpg
+Kimchi fried rice|1 plate|470|68|14|15|korean kanin|kimchi-rice-2411.jpg
+Ramyeon|1 pack, 120 g|510|79|11|16.5|korean shin ramen noodles|ramyeon-3657.jpg
+Army stew|1 bowl|480|44|22|24|korean budae jjigae|budae-2632.jpg
+Fish cake, eomuk|2 sticks|160|16|12|5|korean odeng|eomuk-2882.jpg
+Pajeon|1 slice|180|21|5|8|korean pancake|pajeon-2968.jpg
+Bingsu|1 bowl|420|76|11|9|korean dessert|bingsu-1750.jpg
+
+#world|Thai, Viet, Western & more
+Pad thai|1 plate|590|76|24|21|thai noodles|pad-thai-4408.jpg
+Tom yum soup|1 bowl|150|10|18|4|thai hipon shrimp|tom-yum-2596.jpg
+Thai green curry chicken|1 cup|340|11|22|23.5|thai manok|green-curry-3931.jpg
+Bagoong rice|1 plate|560|78|20|19|thai khao|bagoong-4872.jpg
+Mango sticky rice|1 plate|430|76|6|12|thai dessert|mango-sticky-2998.jpg
+Pho bo|1 bowl|450|58|29|11|vietnamese beef noodles|pho-2651.jpg
+Banh mi|1 sandwich|480|52|22|20|vietnamese|banh-mi-8659.jpg
+Vietnamese spring roll, fresh|2 pieces|160|24|9|3|vietnamese|fresh-roll-3529.jpg
+Nasi goreng|1 plate|600|80|20|22|indonesian fried rice|nasi-goreng-3302.jpg
+Laksa|1 bowl|580|52|24|31|singaporean malaysian noodles|laksa-1971.jpg
+Chicken biryani|1 plate|690|82|34|25|indian rice manok|biryani-2958.jpg
+Butter chicken curry|1 cup|440|14|28|30|indian manok|butter-chicken-5823.jpg
+Naan|1 piece|260|45|9|5|indian bread|naan-2155.jpg
+Hummus|1/4 cup|100|9|5|5.5|persian chickpea|hummus-2904.jpg
+Aglio olio|1 plate|480|62|12|20|italian pasta|aglio-olio-1901.jpg
+Spaghetti bolognese|1 plate|560|70|28|18|italian pasta|bolognese-4953.jpg
+Fish and chips|1 plate|720|66|33|36|isda|fish-chips-3092.jpg
+Buffalo wings|6 pieces|480|6|40|32.5|chicken manok|buffalo-wings-2238.jpg
+Burrito|1 piece|580|66|26|23.5|mexican|burrito-1456.jpg
+Tacos, beef|2 pieces|340|28|19|17|mexican|tacos-4832.jpg
+Quesadilla|1 piece|480|38|23|26|mexican cheese|quesadilla-3115.jpg
+Mashed potato|1/2 cup|120|17|2|5|patatas|mashed-potato-3260.jpg
+Coleslaw|1/2 cup|150|13|1|10.5|salad|coleslaw-4745.jpg
+Waffle with syrup|1 piece|330|50|6|12|breakfast|waffle-3306.jpg
+Croissant|1 piece|230|26|5|12|bread|croissant-3294.jpg
+Cinnamon roll|1 piece|420|60|6|17|bread|cinnamon-roll-3328.jpg
+Banana bread|1 slice|230|36|3|8.5|saging|banana-bread-2603.jpg
+Chocolate chip cookie|1 large|220|30|2|10.5|biskwit|cookie-2423.jpg
+Brownie|1 piece|240|32|3|11.5|chocolate|brownie-2385.jpg
+Granola|1/2 cup|250|33|6|11|cereal|granola-3653.jpg
+Almonds|1 oz, 28 g|164|6|6|14|nuts|almonds-5952.jpg
+Cashews|1 oz, 28 g|157|9|5|12|kasoy nuts|cashews-2089.jpg
+Green tea, plain|1 cup|2|0|0.5|0|tsaa|green-tea-2922.jpg
+Matcha latte|1 medium, 16 oz|240|34|9|7.5|green tea|matcha-latte-6497.jpg
+
+#snacks|Snacks & street food
+Banana cue|1 stick, 2 bananas|280|58|2|6|saging merienda|banana-cue-3526.jpg
+Turon|1 piece|180|32|1.5|6|banana roll merienda|turon-2217.jpg
+Turon with langka|1 piece|200|36|1.5|6|merienda|turon-2217.jpg
+Camote cue|1 stick|270|54|2|6|kamote merienda|camote-cue-4060.jpg
+Maruya|1 piece|190|32|2|6.5|banana fritter merienda|maruya-4830.jpg
+Fish ball|10 pieces|150|18|6|6|street food|fish-ball-5414.jpg
+Squid ball|5 pieces|120|11|6|6|street food|squid-ball-4515.jpg
+Kikiam|5 pieces|180|18|7|9|street food|kikiam-1824.jpg
+Dynamite lumpia|2 pieces|190|13|7|12|sili cheese|dynamite-6737.jpg
+Siomai, pork, steamed|4 pieces|210|12|12|12.5|dumpling|siomai-3862.jpg
+Siopao asado|1 piece|310|48|11|8|pork bun|siopao-4622.jpg
+Siopao bola-bola|1 piece|330|45|13|11|pork bun|siopao-4622.jpg
+Empanada|1 piece|290|29|9|15.5|ilocos vigan|empanada-2366.jpg
+Okoy or ukoy|1 piece|180|16|6|10.5|shrimp fritter|okoy-5154.jpg
+French fries|1 medium serving|330|42|4|16|potato|fries-1848.jpg
+Nachos with cheese|1 serving|350|36|8|19.5||nachos-2079.jpg
+Binatog|1 cup|250|43|5|7|corn coconut|binatog-3627.jpg
+Mais con yelo|1 glass|260|50|6|5|corn ice|mais-con-yelo-2028.jpg
+Oreo|3 cookies|160|25|1|7|cookie biscuit|oreo-2339.jpg
+Popcorn, buttered|2 cups|160|16|2|10||popcorn-2592.jpg
+Pastillas de leche|2 pieces|80|13|2|2|candy|pastillas-4017.jpg
+Yema|2 pieces|100|15|2|3.5|candy|yema-2475.jpg
+Taho|1 cup, 12 oz|250|46|9|3.5|soy tofu sago|taho-1255.jpg
+Clubhouse sandwich|1 whole|590|50|32|29||clubhouse-3486.jpg
+
+#dessert|Kakanin & sweets
+Halo-halo|1 tall glass|400|74|8|8|dessert|halo-halo-1630.jpg
+Biko|1 slice|280|54|3|6|kakanin|biko-2684.jpg
+Bibingka|1 piece|330|50|7|11|kakanin|bibingka-4658.jpg
+Puto bumbong|2 pieces|300|54|3|8|kakanin|puto-bumbong-4204.jpg
+Puto|2 small pieces|140|29|3|1.5|kakanin|puto-2561.jpg
+Puto with cheese|2 small pieces|170|30|4|4|kakanin|puto-cheese-1935.jpg
+Kutsinta|2 pieces|130|30|1|0.5|kakanin|kutsinta-1660.jpg
+Sapin-sapin|1 slice|190|37|2|4|kakanin|sapin-sapin-1900.jpg
+Suman|1 piece|200|40|3|3|kakanin|suman-1500.jpg
+Palitaw|3 pieces|190|36|2|4|kakanin|palitaw-1755.jpg
+Pichi-pichi|3 pieces|190|38|1|4|kakanin cassava|pichi-pichi-5539.jpg
+Maja blanca|1 slice|210|32|2|8.5|kakanin|maja-blanca-1795.jpg
+Kalamay|1 slice|230|45|2|5|kakanin|kalamay-3229.jpg
+Espasol|2 pieces|180|34|2|4|kakanin|espasol-3588.jpg
+Tikoy|1 slice|180|40|2|1||tikoy-2623.jpg
+Cassava cake|1 slice|280|44|3|10.5||cassava-cake-3303.jpg
+Ginataang bilo-bilo|1 bowl|330|57|3|10||bilo-bilo-2899.jpg
+Ube halaya|1/4 cup|180|30|2|6||ube-halaya-3445.jpg
+Fruit salad, Filipino|1/2 cup|220|30|3|10||fruit-salad-3712.jpg
+Buko pie|1 slice|350|43|5|18||buko-pie-1573.jpg
+Egg pie|1 slice|290|38|7|12||egg-pie-2342.jpg
+Mamon|1 piece|200|28|4|8|cake|mamon-3341.jpg
+Hopia, monggo|1 piece|170|27|3|5.5||hopia-2238.jpg
+Brazo de mercedes|1 slice|230|37|6|6.5|cake|brazo-2424.jpg
+Chocolate cake|1 slice|370|51|5|16||chocolate-cake-2714.jpg
+Ube cake|1 slice|350|49|4|15||ube-cake-2210.jpg
+Cheesecake|1 slice|400|32|7|28||cheesecake-5574.jpg
+Mango float|1 slice|330|42|4|16|graham|mango-float-4592.jpg
+Ice cream|1/2 cup|140|17|2.5|7|sorbetes|ice-cream-4516.jpg
+Dirty ice cream|1 cone|160|25|2|6|sorbetes|sorbetes-4888.jpg
+Ice candy|1 piece|80|17|1|1||ice-candy-1947.jpg
+
+#drinks|Drinks
+Buko juice|1 glass|45|9|1.7|0.5|coconut water|buko-juice-2638.jpg
+Sago't gulaman|1 glass, 12 oz|170|43|0|0|samalamig|sago-gulaman-7125.jpg
+Orange juice|1 glass|112|26|2|0.5||orange-juice-1941.jpg
+Cafe latte|1 medium, 16 oz|190|19|13|7|starbucks kape|latte-3013.jpg
+Milk tea with pearls|1 medium, 16 oz|380|70|4|9|bubble boba|milk-tea-1715.jpg
+Milk tea, no pearls|1 medium, 16 oz|250|40|4|8|bubble boba|milk-tea-1715.jpg
+Hot chocolate or tsokolate|1 cup|190|26|7|7|tablea|tsokolate-5160.jpg
+Fresh milk|1 glass, 240 ml|150|12|8|8|gatas|milk-5619.jpg
+Low-fat milk|1 glass, 240 ml|105|12|8|2.5|gatas|milk-5619.jpg
+Yakult|1 bottle, 80 ml|50|11|1|0|probiotic|yakult-2011.jpg
+
+#extras|Sauces & extras
+Banana ketchup|1 tablespoon|20|5|0|0|ufc|banana-ketchup-2174.jpg
+Bagoong alamang, sauteed|1 tablespoon|45|4|3|2|shrimp paste|bagoong-4872.jpg
+Soy sauce|1 tablespoon|9|1|1|0|toyo|soy-sauce-1767.jpg
