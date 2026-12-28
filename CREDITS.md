@@ -87,11 +87,15 @@ Photos are from Wikimedia Commons, cropped to a square and resized.
 | [843Cuisine of the Philippines 19.jpg](<https://commons.wikimedia.org/wiki/File:843Cuisine_of_the_Philippines_19.jpg>) | Judgefloro | CC0 |
 | [JfMalhacan9018MeycauayanCityfvf 06.JPG](<https://commons.wikimedia.org/wiki/File:JfMalhacan9018MeycauayanCityfvf_06.JPG>) | Judgefloro | CC BY-SA 4.0 |
 | [Escabeche Filipino Food at Night.jpg](<https://commons.wikimedia.org/wiki/File:Escabeche_Filipino_Food_at_Night.jpg>) | LadyPinayForever | CC BY 4.0 |
+| [Butter Garlic Shrimp (with rice), Haleiwa, Hawaii.jpg](<https://commons.wikimedia.org/wiki/File:Butter_Garlic_Shrimp_(with_rice),_Haleiwa,_Hawaii.jpg>) | Zheng Zhou | CC BY-SA 4.0 |
 | [Adobong pusit (Squid adobo, Philippines) 02.jpg](<https://commons.wikimedia.org/wiki/File:Adobong_pusit_(Squid_adobo,_Philippines)_02.jpg>) | Obsidian Soul | CC0 |
 | [Calamares is a popular dish in many cuisines, especially in Mediterranean and Filipino food cultures. It consists of battered and deep-fried squid rings, often served as an appetizer or snack.jpg](<https://commons.wikimedia.org/wiki/File:Calamares_is_a_popular_dish_in_many_cuisines,_especially_in_Mediterranean_and_Filipino_food_cultures._It_consists_of_battered_and_deep-fried_squid_rings,_often_served_as_an_appetizer_or_snack.jpg>) | TheSpoonShadow | CC BY-SA 4.0 |
+| [Inihaw na pusit Pampanga (Probinsya; 2023-08-25) E911a 01.jpg](<https://commons.wikimedia.org/wiki/File:Inihaw_na_pusit_Pampanga_(Probinsya;_2023-08-25)_E911a_01.jpg>) | E911a | CC BY-SA 4.0 |
 | [Ginataang hipon - shrimp in coconut milk (Philippines).jpg](<https://commons.wikimedia.org/wiki/File:Ginataang_hipon_-_shrimp_in_coconut_milk_(Philippines).jpg>) | Obsidian Soul | CC0 |
 | [SPECIAL FRIED OR STEAMED DAKUMO CRABS IN PANGASINAN.jpg](<https://commons.wikimedia.org/wiki/File:SPECIAL_FRIED_OR_STEAMED_DAKUMO_CRABS_IN_PANGASINAN.jpg>) | Elmer Centeno Guevarra | CC BY-SA 4.0 |
 | [Freshippo steamed mussels with garlic sauce.jpg](<https://commons.wikimedia.org/wiki/File:Freshippo_steamed_mussels_with_garlic_sauce.jpg>) | Fumikas Sagisavas | CC0 |
+| [Baked Tahong.jpg](<https://commons.wikimedia.org/wiki/File:Baked_Tahong.jpg>) | Kunokuno | CC BY-SA 4.0 |
+| [Halaan soup.jpg](<https://commons.wikimedia.org/wiki/File:Halaan_soup.jpg>) | CNEcija12345 | CC BY-SA 4.0 |
 | [Kinilaw of Northern Mindanao.jpg](<https://commons.wikimedia.org/wiki/File:Kinilaw_of_Northern_Mindanao.jpg>) | Lokalpedia | CC BY-SA 4.0 |
 | [Daing na bangus.jpg](<https://commons.wikimedia.org/wiki/File:Daing_na_bangus.jpg>) | bingbing on flickr | CC BY 2.0 |
 | [Daing na bangus.jpg](<https://commons.wikimedia.org/wiki/File:Daing_na_bangus.jpg>) | bingbing on flickr | CC BY 2.0 |
@@ -106,6 +110,7 @@ Photos are from Wikimedia Commons, cropped to a square and resized.
 | [Filipino Spaghetti 2.0.jpg](<https://commons.wikimedia.org/wiki/File:Filipino_Spaghetti_2.0.jpg>) | Arnold Gatilao | CC BY 2.0 |
 | [Jollibee noodle dishes open.jpg](<https://commons.wikimedia.org/wiki/File:Jollibee_noodle_dishes_open.jpg>) | RightCowLeftCoast | CC BY 4.0 |
 | [Cheesy Yumburger.jpg](<https://commons.wikimedia.org/wiki/File:Cheesy_Yumburger.jpg>) | TwentytwoAug | CC BY-SA 4.0 |
+| [Burger Steak Supreme from Jollibee at The Outlets (2026-05-27).jpg](<https://commons.wikimedia.org/wiki/File:Burger_Steak_Supreme_from_Jollibee_at_The_Outlets_(2026-05-27).jpg>) | Wide Awake! | CC BY 4.0 |
 | [Jollibee Halo-halo and Peach Mango Pie.jpg](<https://commons.wikimedia.org/wiki/File:Jollibee_Halo-halo_and_Peach_Mango_Pie.jpg>) | Dan Lundberg | CC BY-SA 2.0 |
 | [롤링파스타 월계이마트점 까르보나라 2.jpg](<https://commons.wikimedia.org/wiki/File:%EB%A1%A4%EB%A7%81%ED%8C%8C%EC%8A%A4%ED%83%80_%EC%9B%94%EA%B3%84%EC%9D%B4%EB%A7%88%ED%8A%B8%EC%A0%90_%EA%B9%8C%EB%A5%B4%EB%B3%B4%EB%82%98%EB%9D%BC_2.jpg>) | 궁셔리여사 | CC BY 4.0 |
 | [Baked macaroni and cheese - Rocky & Carlo's.jpg](<https://commons.wikimedia.org/wiki/File:Baked_macaroni_and_cheese_-_Rocky_%26_Carlo%27s.jpg>) | Jason Lam | CC BY-SA 2.0 |
@@ -127,7 +132,9 @@ Photos are from Wikimedia Commons, cropped to a square and resized.
 | [Sigarilyasjf1338.JPG](<https://commons.wikimedia.org/wiki/File:Sigarilyasjf1338.JPG>) | Ramon FVelasquez | CC BY-SA 3.0 |
 | [Japanese SilkyTofu (Kinugoshi Tofu).JPG](<https://commons.wikimedia.org/wiki/File:Japanese_SilkyTofu_(Kinugoshi_Tofu).JPG>) | DryPot | CC BY-SA 3.0 |
 | [Achara.jpg](<https://commons.wikimedia.org/wiki/File:Achara.jpg>) | Kramthenik27 | CC BY-SA 4.0 |
+| [Boiled pumpkin with roasted sweet potato and vegetables.jpg](<https://commons.wikimedia.org/wiki/File:Boiled_pumpkin_with_roasted_sweet_potato_and_vegetables.jpg>) | Suleiman213 | CC BY-SA 4.0 |
 | [CookedCornOnTheCob.JPG](<https://commons.wikimedia.org/wiki/File:CookedCornOnTheCob.JPG>) | Jonathunder | CC BY-SA 3.0 |
+| [Potato flowers 2016 G1.jpg](<https://commons.wikimedia.org/wiki/File:Potato_flowers_2016_G1.jpg>) | George Chernilevsky | Public domain |
 | [Hong Kong Okra Aug 25 2012.JPG](<https://commons.wikimedia.org/wiki/File:Hong_Kong_Okra_Aug_25_2012.JPG>) | Earth100 | CC BY-SA 3.0 |
 | [Chou-fleur 02.jpg](<https://commons.wikimedia.org/wiki/File:Chou-fleur_02.jpg>) | Coyau | CC BY-SA 3.0 |
 | [Vegetable-Carrot-Bundle-wStalks.jpg](<https://commons.wikimedia.org/wiki/File:Vegetable-Carrot-Bundle-wStalks.jpg>) | Evan-Amos | Public domain |
@@ -140,7 +147,9 @@ Photos are from Wikimedia Commons, cropped to a square and resized.
 | [Carabao mangoes (Philippines).jpg](<https://commons.wikimedia.org/wiki/File:Carabao_mangoes_(Philippines).jpg>) | Obsidian Soul | CC0 |
 | [കൈതച്ചക്ക.jpg](<https://commons.wikimedia.org/wiki/File:%E0%B4%95%E0%B5%88%E0%B4%A4%E0%B4%9A%E0%B5%8D%E0%B4%9A%E0%B4%95%E0%B5%8D%E0%B4%95.jpg>) | Suniltg at Malayalam Wikipedia | CC BY 3.0 |
 | [Taiwan 2009 Tainan City Organic Farm Watermelon FRD 7962.jpg](<https://commons.wikimedia.org/wiki/File:Taiwan_2009_Tainan_City_Organic_Farm_Watermelon_FRD_7962.jpg>) | Fred Hsu ( Wikipedia:User:Fred Hsu on en.wikipedia ) | CC BY-SA 3.0 |
+| [Cantaloupe.jpg](<https://commons.wikimedia.org/wiki/File:Cantaloupe.jpg>) | Renee Comet (Photographer) | Public domain |
 | [Oranges - whole-halved-segment.jpg](<https://commons.wikimedia.org/wiki/File:Oranges_-_whole-halved-segment.jpg>) | Ivar Leidus | CC BY-SA 4.0 |
+| [Bayombong banner.jpg](<https://commons.wikimedia.org/wiki/File:Bayombong_banner.jpg>) | Shubert Ciencia from Nueva Ecija, Philippines | CC BY 2.0 |
 | [Pomelo fruit.jpg](<https://commons.wikimedia.org/wiki/File:Pomelo_fruit.jpg>) | Ivar Leidus | CC BY-SA 4.0 |
 | [Grapes, Rostov-on-Don, Russia.jpg](<https://commons.wikimedia.org/wiki/File:Grapes,_Rostov-on-Don,_Russia.jpg>) | Vyacheslav Argenberg | CC BY 4.0 |
 | [Guava pink fruit.jpg](<https://commons.wikimedia.org/wiki/File:Guava_pink_fruit.jpg>) | Ivar Leidus | CC BY-SA 4.0 |
@@ -165,6 +174,7 @@ Photos are from Wikimedia Commons, cropped to a square and resized.
 | [WHOPPER with Cheese, at Burger King (2014.05.04).jpg](<https://commons.wikimedia.org/wiki/File:WHOPPER_with_Cheese,_at_Burger_King_(2014.05.04).jpg>) | Lombroso | CC BY-SA 3.0 |
 | [French Fries.JPG](<https://commons.wikimedia.org/wiki/File:French_Fries.JPG>) | StockSnap | CC0 |
 | [Pizza-3007395.jpg](<https://commons.wikimedia.org/wiki/File:Pizza-3007395.jpg>) | igorovsyannykov | CC0 |
+| [Single slice of deep dish cheese pizza from Armand's.jpg](<https://commons.wikimedia.org/wiki/File:Single_slice_of_deep_dish_cheese_pizza_from_Armand%27s.jpg>) | Ser Amantio di Nicolao | CC BY-SA 4.0 |
 | [Steamed-Pork-Buns-BBQ Siopao-Asado-Recipe.webp](<https://commons.wikimedia.org/wiki/File:Steamed-Pork-Buns-BBQ_Siopao-Asado-Recipe.webp>) | rivertenkitchen | CC BY-SA 4.0 |
 | [Yellow dim sum in steamer basket.jpg](<https://commons.wikimedia.org/wiki/File:Yellow_dim_sum_in_steamer_basket.jpg>) | Mshuang2 | CC0 |
 | [Glazed doughnut (1387303).jpg](<https://commons.wikimedia.org/wiki/File:Glazed_doughnut_(1387303).jpg>) | Unknown author Unknown author | CC0 |
@@ -183,11 +193,13 @@ Photos are from Wikimedia Commons, cropped to a square and resized.
 | [Mais con yelo.jpg](<https://commons.wikimedia.org/wiki/File:Mais_con_yelo.jpg>) | Kabu Sawsaw | CC BY-SA 4.0 |
 | [Oreo-Two-Cookies.png](<https://commons.wikimedia.org/wiki/File:Oreo-Two-Cookies.png>) | Evan-Amos | Public domain |
 | [Popcorn - Studio - 2011.jpg](<https://commons.wikimedia.org/wiki/File:Popcorn_-_Studio_-_2011.jpg>) | Bill Ebbesen | CC BY-SA 3.0 |
+| [Polvoron chronicles.jpg](<https://commons.wikimedia.org/wiki/File:Polvoron_chronicles.jpg>) | Elmer Centeno Guevarra | CC BY-SA 4.0 |
 | [Pastillas made from carabao's milk.jpg](<https://commons.wikimedia.org/wiki/File:Pastillas_made_from_carabao%27s_milk.jpg>) | Lokalpedia | CC BY-SA 4.0 |
 | [Yema (Philippines).jpg](<https://commons.wikimedia.org/wiki/File:Yema_(Philippines).jpg>) | Bing Ramos | CC BY 2.0 |
 | [Taho2.jpg](<https://commons.wikimedia.org/wiki/File:Taho2.jpg>) | w:en:User:Kguirnela | CC BY 2.5 |
 | [Club sandwich at Café Picnic.jpg](<https://commons.wikimedia.org/wiki/File:Club_sandwich_at_Caf%C3%A9_Picnic.jpg>) | JIP | CC BY-SA 4.0 |
 | [Halo-Halo.jpg](<https://commons.wikimedia.org/wiki/File:Halo-Halo.jpg>) | Herbertkikoy | CC BY-SA 4.0 |
+| [Leche Flan 01.jpg](<https://commons.wikimedia.org/wiki/File:Leche_Flan_01.jpg>) | Marife.altabano | CC BY-SA 4.0 |
 | [Sticky Rice Cake Biko.jpg](<https://commons.wikimedia.org/wiki/File:Sticky_Rice_Cake_Biko.jpg>) | Herbertkikoy | CC BY-SA 4.0 |
 | [02545jfPlaza Publika de Baliuag Bulacanfvf 03.jpg](<https://commons.wikimedia.org/wiki/File:02545jfPlaza_Publika_de_Baliuag_Bulacanfvf_03.jpg>) | Judgefloro | CC0 |
 | [9466Pampanga Tilapia Festival Guagua 36.jpg](<https://commons.wikimedia.org/wiki/File:9466Pampanga_Tilapia_Festival_Guagua_36.jpg>) | Judgefloro | CC0 |
@@ -204,6 +216,7 @@ Photos are from Wikimedia Commons, cropped to a square and resized.
 | [Cassava cake (Philippines) 2.jpg](<https://commons.wikimedia.org/wiki/File:Cassava_cake_(Philippines)_2.jpg>) | Obsidian Soul | CC0 |
 | [Binignit (Philippines).jpg](<https://commons.wikimedia.org/wiki/File:Binignit_(Philippines).jpg>) | Obsidian Soul | CC0 |
 | [Ube halaya, Filipino dessert.jpg](<https://commons.wikimedia.org/wiki/File:Ube_halaya,_Filipino_dessert.jpg>) | Lokalpedia | CC BY-SA 4.0 |
+| [Buko Pandan Salad Recipe.jpg](<https://commons.wikimedia.org/wiki/File:Buko_Pandan_Salad_Recipe.jpg>) | Joost Nusselder | CC BY 2.0 |
 | [Buko Fruit Salad by Isi Laureano.jpg](<https://commons.wikimedia.org/wiki/File:Buko_Fruit_Salad_by_Isi_Laureano.jpg>) | Isi Laureano | CC BY-SA 4.0 |
 | [Buko-pie.jpg](<https://commons.wikimedia.org/wiki/File:Buko-pie.jpg>) | Martin Sordilla | CC BY 2.0 |
 | [Egg pie Filipino2.jpg](<https://commons.wikimedia.org/wiki/File:Egg_pie_Filipino2.jpg>) | Unknown | CC BY-SA 4.0 |
@@ -222,6 +235,7 @@ Photos are from Wikimedia Commons, cropped to a square and resized.
 | [Young Coconut Drink.jpg](<https://commons.wikimedia.org/wiki/File:Young_Coconut_Drink.jpg>) | Shameelnurani313 | CC BY-SA 4.0 |
 | [Calamansi juice (Philippines).jpg](<https://commons.wikimedia.org/wiki/File:Calamansi_juice_(Philippines).jpg>) | punctuated | CC BY 2.0 |
 | [Orangejuice.jpg](<https://commons.wikimedia.org/wiki/File:Orangejuice.jpg>) | rawpixel.com | CC0 |
+| [Mango Shake 2.jpg](<https://commons.wikimedia.org/wiki/File:Mango_Shake_2.jpg>) | MarvinBikolano | CC BY-SA 4.0 |
 | [Caffe Latte at Pulse Cafe.jpg](<https://commons.wikimedia.org/wiki/File:Caffe_Latte_at_Pulse_Cafe.jpg>) | B adger1 | CC0 |
 | [Bubble Tea.png](<https://commons.wikimedia.org/wiki/File:Bubble_Tea.png>) | Howief | CC BY-SA 3.0 |
 | [Cafe Roces Ensaymada at Tsokolate (Philippines).jpg](<https://commons.wikimedia.org/wiki/File:Cafe_Roces_Ensaymada_at_Tsokolate_(Philippines).jpg>) | Yvette Tan | CC BY 2.0 |
@@ -235,6 +249,7 @@ Photos are from Wikimedia Commons, cropped to a square and resized.
 | [Lemonchicken.jpg](<https://commons.wikimedia.org/wiki/File:Lemonchicken.jpg>) | Frances Ellen | CC BY-SA 2.0 |
 | [Kung-pao-shanghai.jpg](<https://commons.wikimedia.org/wiki/File:Kung-pao-shanghai.jpg>) | Steven G. Johnson | CC BY-SA 3.0 |
 | [Flickr preppybyday 4786746354--Orange chicken.jpg](<https://commons.wikimedia.org/wiki/File:Flickr_preppybyday_4786746354--Orange_chicken.jpg>) | Evan Joshua Swigart (TheCulinaryGeek) from Chicago, Illinois, USA; hometown of Ames, Iowa, USA | CC BY 2.0 |
+| [Broccoli beef (5457397534).jpg](<https://commons.wikimedia.org/wiki/File:Broccoli_beef_(5457397534).jpg>) | jeffreyw | CC BY 2.0 |
 | [Chow fun beef.jpg](<https://commons.wikimedia.org/wiki/File:Chow_fun_beef.jpg>) | Traininteriorguy | CC BY 4.0 |
 | [Chen Mapo Tofu.jpg](<https://commons.wikimedia.org/wiki/File:Chen_Mapo_Tofu.jpg>) | ZhengZhou | CC BY-SA 4.0 |
 | [Peking Duck, 2014 (02).jpg](<https://commons.wikimedia.org/wiki/File:Peking_Duck,_2014_(02).jpg>) | City Foodsters | CC BY 2.0 |
@@ -261,12 +276,14 @@ Photos are from Wikimedia Commons, cropped to a square and resized.
 | [とんから亭 武蔵野ブラックかつカレー - 1.jpg](<https://commons.wikimedia.org/wiki/File:%E3%81%A8%E3%82%93%E3%81%8B%E3%82%89%E4%BA%AD_%E6%AD%A6%E8%94%B5%E9%87%8E%E3%83%96%E3%83%A9%E3%83%83%E3%82%AF%E3%81%8B%E3%81%A4%E3%82%AB%E3%83%AC%E3%83%BC_-_1.jpg>) | Kyu3a | CC BY-SA 4.0 |
 | [Oyakodon 003.jpg](<https://commons.wikimedia.org/wiki/File:Oyakodon_003.jpg>) | Ocdp | CC0 |
 | [Tonkotsu ramen.JPG](<https://commons.wikimedia.org/wiki/File:Tonkotsu_ramen.JPG>) | No machine-readable author provided. Schellack assumed (based on copyright claims). | Public domain |
+| [Tempura-Udon-Nudeln.JPG](<https://commons.wikimedia.org/wiki/File:Tempura-Udon-Nudeln.JPG>) | Dr. Bernd Gross | CC BY-SA 4.0 |
 | [Yakisoba - 01.jpg](<https://commons.wikimedia.org/wiki/File:Yakisoba_-_01.jpg>) | Quercus acuta | CC BY-SA 4.0 |
 | [Tempura 01.jpg](<https://commons.wikimedia.org/wiki/File:Tempura_01.jpg>) | Yaco\* | CC BY 2.0 |
 | [California Sushi (26571101885).jpg](<https://commons.wikimedia.org/wiki/File:California_Sushi_(26571101885).jpg>) | Tim Reckmann from Hamm, Deutschland | CC BY 2.0 |
 | [Sashimi of São Paulo.jpg](<https://commons.wikimedia.org/wiki/File:Sashimi_of_S%C3%A3o_Paulo.jpg>) | Wilfredo Rodríguez (Wilfredor) | CC BY-SA 4.0 |
 | [Sashimi of São Paulo.jpg](<https://commons.wikimedia.org/wiki/File:Sashimi_of_S%C3%A3o_Paulo.jpg>) | Wilfredo Rodríguez (Wilfredor) | CC BY-SA 4.0 |
 | [Sashimi of São Paulo.jpg](<https://commons.wikimedia.org/wiki/File:Sashimi_of_S%C3%A3o_Paulo.jpg>) | Wilfredo Rodríguez (Wilfredor) | CC BY-SA 4.0 |
+| [Gyoza no Antei - 3.jpg](<https://commons.wikimedia.org/wiki/File:Gyoza_no_Antei_-_3.jpg>) | Enming Yan / 闫恩铭 | CC BY-SA 4.0 |
 | [ソースとポン酢のたこ焼き.jpg](<https://commons.wikimedia.org/wiki/File:%E3%82%BD%E3%83%BC%E3%82%B9%E3%81%A8%E3%83%9D%E3%83%B3%E9%85%A2%E3%81%AE%E3%81%9F%E3%81%93%E7%84%BC%E3%81%8D.jpg>) | 加茂川の民 | CC0 |
 | [Okonomiyaki 001.jpg](<https://commons.wikimedia.org/wiki/File:Okonomiyaki_001.jpg>) | ume-y | CC BY 2.0 |
 | [Bento box from a grocery store.jpg](<https://commons.wikimedia.org/wiki/File:Bento_box_from_a_grocery_store.jpg>) | Dllu | CC BY-SA 4.0 |
@@ -303,6 +320,7 @@ Photos are from Wikimedia Commons, cropped to a square and resized.
 | [Aglio e olio.jpg](<https://commons.wikimedia.org/wiki/File:Aglio_e_olio.jpg>) | Spaghetti\_aglio\_olio\_e\_peperoncino\_by\_matsuyuki\_retouched.jpg derivative work: Jbarta ( talk ) | CC BY-SA 2.0 |
 | [Spaghetti Bolognese - Figaros, Brighton 2023-10-06.jpg](<https://commons.wikimedia.org/wiki/File:Spaghetti_Bolognese_-_Figaros,_Brighton_2023-10-06.jpg>) | Andy Li | CC0 |
 | [Fish and chips blackpool.jpg](<https://commons.wikimedia.org/wiki/File:Fish_and_chips_blackpool.jpg>) | Matthias Meckel | CC BY-SA 4.0 |
+| [Liat Portal for Foodie Disorder - Homemade grilled salmon with butternut squash.jpg](<https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Homemade_grilled_salmon_with_butternut_squash.jpg>) | HaJunkiyada | CC BY-SA 4.0 |
 | [Buffalo wings-01.jpg](<https://commons.wikimedia.org/wiki/File:Buffalo_wings-01.jpg>) | Clotee Pridgen Allochuku | CC BY 2.0 |
 | [Burrito.JPG](<https://commons.wikimedia.org/wiki/File:Burrito.JPG>) | samuelfernandezrivera | CC0 |
 | [001 Tacos de carnitas, carne asada y al pastor.jpg](<https://commons.wikimedia.org/wiki/File:001_Tacos_de_carnitas,_carne_asada_y_al_pastor.jpg>) | Larry Miller | CC BY-SA 2.0 |
@@ -317,6 +335,7 @@ Photos are from Wikimedia Commons, cropped to a square and resized.
 | [Chocolatebrownie.JPG](<https://commons.wikimedia.org/wiki/File:Chocolatebrownie.JPG>) | Ɱ | CC BY-SA 3.0 |
 | [Granola, yogurt, fruit. (16696981528).jpg](<https://commons.wikimedia.org/wiki/File:Granola,_yogurt,_fruit._(16696981528).jpg>) | Arnold Gatilao from Oakland, CA, USA | CC BY 2.0 |
 | [Almonds - in shell, shell cracked open, shelled, blanched.jpg](<https://commons.wikimedia.org/wiki/File:Almonds_-_in_shell,_shell_cracked_open,_shelled,_blanched.jpg>) | Ivar Leidus | CC BY-SA 4.0 |
+| [Roasted Cashew Nuts (52746470588).jpg](<https://commons.wikimedia.org/wiki/File:Roasted_Cashew_Nuts_(52746470588).jpg>) | Choo Yut Shing from Singapore, Singapore | CC BY 2.0 |
 | [Green tea 3 appearances.jpg](<https://commons.wikimedia.org/wiki/File:Green_tea_3_appearances.jpg>) | Alessandro Martini | CC0 |
 | [Iced Hojicha Latte and Iced Matcha Latte - Rawlab Juice & Tea 2025-07-12.jpg](<https://commons.wikimedia.org/wiki/File:Iced_Hojicha_Latte_and_Iced_Matcha_Latte_-_Rawlab_Juice_%26_Tea_2025-07-12.jpg>) | Andy Li | CC0 |
 | [BrezelnSalz02 (cropped).JPG](<https://commons.wikimedia.org/wiki/File:BrezelnSalz02_(cropped).JPG>) | Sundar1 | CC BY-SA 3.0 |
@@ -358,3 +377,58 @@ Photos are from Wikimedia Commons, cropped to a square and resized.
 | [Pocari Sweat logo.png](<https://commons.wikimedia.org/wiki/File:Pocari_Sweat_logo.png>) | Otsuka Pharmaceutical | Public domain |
 | [Kombucha Mature.jpg](<https://commons.wikimedia.org/wiki/File:Kombucha_Mature.jpg>) | Mgarten at English Wikipedia | CC BY-SA 3.0 |
 | [Soju.jpg](<https://commons.wikimedia.org/wiki/File:Soju.jpg>) | Graham Hills | CC BY 2.0 |
+| [VocaDi-Diet,Fast food.jpeg](<https://commons.wikimedia.org/wiki/File:VocaDi-Diet,Fast_food.jpeg>) | Compiled by chris 論 (for the individual photographers see the sources section) | CC BY-SA 4.0 |
+| [Chicken Nuggets.jpg](<https://commons.wikimedia.org/wiki/File:Chicken_Nuggets.jpg>) | James Palinsad | CC BY-SA 2.0 |
+| [Longaniza.jpg](<https://commons.wikimedia.org/wiki/File:Longaniza.jpg>) | No machine-readable author provided. Ardo Beltz assumed (based on copyright claims). | CC BY-SA 3.0 |
+| [Tocino.jpg](<https://commons.wikimedia.org/wiki/File:Tocino.jpg>) | Original uploaded by Kguirnela (Transfered by Diádoco ) | CC BY 2.5 |
+| [Beef tapa with steamed rice and sliced tomato and cucumber.jpg](<https://commons.wikimedia.org/wiki/File:Beef_tapa_with_steamed_rice_and_sliced_tomato_and_cucumber.jpg>) | Efrenefren | CC BY-SA 4.0 |
+| [Made20bacon.png](<https://commons.wikimedia.org/wiki/File:Made20bacon.png>) | Made20rder555 | Public domain |
+| [Ham (4).jpg](<https://commons.wikimedia.org/wiki/File:Ham_(4).jpg>) | Renee Comet (Photographer) | Public domain |
+| [Hamburger patty.jpg](<https://commons.wikimedia.org/wiki/File:Hamburger_patty.jpg>) | Lucas , cropped from PDphoto.org | Public domain |
+| [Yellow dim sum in steamer basket.jpg](<https://commons.wikimedia.org/wiki/File:Yellow_dim_sum_in_steamer_basket.jpg>) | Mshuang2 | CC0 |
+| [Lumpiang Shanghai (Philippines).jpg](<https://commons.wikimedia.org/wiki/File:Lumpiang_Shanghai_(Philippines).jpg>) | Arnold Gatilao | CC BY 2.0 |
+| [Chorizos P6021974.jpg](<https://commons.wikimedia.org/wiki/File:Chorizos_P6021974.jpg>) | Amasuela-Luis Lafuente Agudín | CC BY-SA 4.0 |
+| [Wuxiang zz.jpg](<https://commons.wikimedia.org/wiki/File:Wuxiang_zz.jpg>) | Chensiyuan | CC BY-SA 3.0 |
+| [Processed seafood clipped.jpg](<https://commons.wikimedia.org/wiki/File:Processed_seafood_clipped.jpg>) | Wee Keat Chin | CC BY 2.0 |
+| [만두.jpg](<https://commons.wikimedia.org/wiki/File:%EB%A7%8C%EB%91%90.jpg>) | Raven9722 | CC0 |
+| [Gyoza no Antei - 3.jpg](<https://commons.wikimedia.org/wiki/File:Gyoza_no_Antei_-_3.jpg>) | Enming Yan / 闫恩铭 | CC BY-SA 4.0 |
+| [Pork Steamed Wontons.jpg](<https://commons.wikimedia.org/wiki/File:Pork_Steamed_Wontons.jpg>) | Sumit Surai | CC BY-SA 4.0 |
+| [Chanos chanos.jpg](<https://commons.wikimedia.org/wiki/File:Chanos_chanos.jpg>) | Elisabeth Morcel | CC BY-SA 4.0 |
+| [Fishfinger classic fried 2.jpg](<https://commons.wikimedia.org/wiki/File:Fishfinger_classic_fried_2.jpg>) | Superbass | CC BY-SA 4.0 |
+| [French Fries.JPG](<https://commons.wikimedia.org/wiki/File:French_Fries.JPG>) | StockSnap | CC0 |
+| [Mmm... sliders and deep fried hash browns (7958927842).jpg](<https://commons.wikimedia.org/wiki/File:Mmm..._sliders_and_deep_fried_hash_browns_(7958927842).jpg>) | jeffreyw | CC BY 2.0 |
+| [KFC Popcorn Chicken (12956064765).jpg](<https://commons.wikimedia.org/wiki/File:KFC_Popcorn_Chicken_(12956064765).jpg>) | Mike Mozart from Funny YouTube, USA | CC BY 2.0 |
+| [Cooked corned beef.JPG](<https://commons.wikimedia.org/wiki/File:Cooked_corned_beef.JPG>) | BrokenSphere | CC BY-SA 3.0 |
+| [13-08-31-wien-redaktionstreffen-EuT-by-Bi-frie-168.jpg](<https://commons.wikimedia.org/wiki/File:13-08-31-wien-redaktionstreffen-EuT-by-Bi-frie-168.jpg>) | Bi-frie ( talk ) | CC BY 3.0 |
+| [RenoLiverSpread.jpg](<https://commons.wikimedia.org/wiki/File:RenoLiverSpread.jpg>) | Markoolio97 | CC0 |
+| [16-07-2017 Can of Sardines, Alva, Portugal.JPG](<https://commons.wikimedia.org/wiki/File:16-07-2017_Can_of_Sardines,_Alva,_Portugal.JPG>) | Kolforn ( Kolforn ) I'd appreciate if you could mail me (Kolforn@gmail.com) if you want to use this picture out of the W | CC BY-SA 4.0 |
+| [Lucky Me! Pancit Canton instant noodles (Philippines).jpg](<https://commons.wikimedia.org/wiki/File:Lucky_Me!_Pancit_Canton_instant_noodles_(Philippines).jpg>) | Obsidian Soul | CC0 |
+| [Yakisoba - 01.jpg](<https://commons.wikimedia.org/wiki/File:Yakisoba_-_01.jpg>) | Quercus acuta | CC BY-SA 4.0 |
+| [Indomie Mie Goreng Iga Penyet 1.JPG](<https://commons.wikimedia.org/wiki/File:Indomie_Mie_Goreng_Iga_Penyet_1.JPG>) | Gunawan Kartapranata | CC BY-SA 3.0 |
+| [Mama instant noodle block.jpg](<https://commons.wikimedia.org/wiki/File:Mama_instant_noodle_block.jpg>) | Takeaway | CC BY-SA 3.0 |
+| [辛ラーメン.jpg](<https://commons.wikimedia.org/wiki/File:%E8%BE%9B%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3.jpg>) | 加茂川の民 | CC0 |
+| [Neoguri Ramyeon 2 (7423224368).jpg](<https://commons.wikimedia.org/wiki/File:Neoguri_Ramyeon_2_(7423224368).jpg>) | geraldford from Seattle, USA | CC BY-SA 2.0 |
+| [Nongshim Chapagetti 20201120 003.jpg](<https://commons.wikimedia.org/wiki/File:Nongshim_Chapagetti_20201120_003.jpg>) | Mobius6 | CC BY-SA 4.0 |
+| [Buldak Ramen 20210114 004.jpg](<https://commons.wikimedia.org/wiki/File:Buldak_Ramen_20210114_004.jpg>) | Mobius6 | CC BY-SA 4.0 |
+| [Bibim myeon by yosshi.jpg](<https://commons.wikimedia.org/wiki/File:Bibim_myeon_by_yosshi.jpg>) | yosshi | CC BY-SA 2.0 |
+| [Cooked dangmyeon.jpg](<https://commons.wikimedia.org/wiki/File:Cooked_dangmyeon.jpg>) | 토리랑 | CC BY 4.0 |
+| [Rice vermicelli.jpg](<https://commons.wikimedia.org/wiki/File:Rice_vermicelli.jpg>) | Popo le Chien | CC BY-SA 3.0 |
+| [Fried Krupuk Udang.JPG](<https://commons.wikimedia.org/wiki/File:Fried_Krupuk_Udang.JPG>) | Midori | CC BY 3.0 |
+| [Fritos on a white background.jpg](<https://commons.wikimedia.org/wiki/File:Fritos_on_a_white_background.jpg>) | Mx. Granger | CC0 |
+| [No Name cheese flavour twists, Canada, detail 02.jpg](<https://commons.wikimedia.org/wiki/File:No_Name_cheese_flavour_twists,_Canada,_detail_02.jpg>) | Chris Woodrich | CC BY-SA 4.0 |
+| [Reducedfatrufflesonplate.JPG](<https://commons.wikimedia.org/wiki/File:Reducedfatrufflesonplate.JPG>) | Mercurywoodrose | CC BY-SA 3.0 |
+| [French Fries.JPG](<https://commons.wikimedia.org/wiki/File:French_Fries.JPG>) | StockSnap | CC0 |
+| [El Coyote Market & Deli - February 2023 - Sarah Stierch 02.jpg](<https://commons.wikimedia.org/wiki/File:El_Coyote_Market_%26_Deli_-_February_2023_-_Sarah_Stierch_02.jpg>) | Missvain | CC BY 4.0 |
+| [BrezelnSalz02 (cropped).JPG](<https://commons.wikimedia.org/wiki/File:BrezelnSalz02_(cropped).JPG>) | Sundar1 | CC BY-SA 3.0 |
+| [Arare rice crackers-0415.jpg](<https://commons.wikimedia.org/wiki/File:Arare_rice_crackers-0415.jpg>) | Raimond Spekking | CC BY-SA 4.0 |
+| [Mixed nuts small white1.jpg](<https://commons.wikimedia.org/wiki/File:Mixed_nuts_small_white1.jpg>) | User:Melchoir | CC BY-SA 3.0 |
+| [Seaweed flavored crispy peanuts.jpg](<https://commons.wikimedia.org/wiki/File:Seaweed_flavored_crispy_peanuts.jpg>) | Fumikas Sagisavas | CC0 |
+| [Roasted Peanuts with shell.jpg](<https://commons.wikimedia.org/wiki/File:Roasted_Peanuts_with_shell.jpg>) | Sanjay Acharya | CC BY-SA 4.0 |
+| [Cancha corn snack.jpg](<https://commons.wikimedia.org/wiki/File:Cancha_corn_snack.jpg>) | ProjectManhattan | CC0 |
+| [Манго сушеное.jpg](<https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D0%BD%D0%B3%D0%BE_%D1%81%D1%83%D1%88%D0%B5%D0%BD%D0%BE%D0%B5.jpg>) | Pannet | CC BY-SA 4.0 |
+| [Chips de bananes de São Tomé-et-Príncipe.jpg](<https://commons.wikimedia.org/wiki/File:Chips_de_bananes_de_S%C3%A3o_Tom%C3%A9-et-Pr%C3%ADncipe.jpg>) | Ji-Elle | CC BY-SA 4.0 |
+| [Saltine-Crackers.JPG](<https://commons.wikimedia.org/wiki/File:Saltine-Crackers.JPG>) | Evan-Amos | Public domain |
+| [Picknick sticks, black and white split (13405981225).jpg](<https://commons.wikimedia.org/wiki/File:Picknick_sticks,_black_and_white_split_(13405981225).jpg>) | Bodo | CC BY 2.0 |
+| [Akbar Mashti.JPG](<https://commons.wikimedia.org/wiki/File:Akbar_Mashti.JPG>) | IDangerMouse | Public domain |
+| [Galleta María.jpg](<https://commons.wikimedia.org/wiki/File:Galleta_Mar%C3%ADa.jpg>) | Diádoco , Bucephala | CC BY-SA 3.0 |
+| [2016 1129 Turin Grissini.jpg](<https://commons.wikimedia.org/wiki/File:2016_1129_Turin_Grissini.jpg>) | Takeaway | CC BY-SA 4.0 |

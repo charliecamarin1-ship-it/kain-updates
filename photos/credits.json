@@ -886,6 +886,16 @@
    "Escabeche"
   ]
  },
+ "butter-shrimp-5178": {
+  "key": "butter-shrimp",
+  "title": "File:Butter Garlic Shrimp (with rice), Haleiwa, Hawaii.jpg",
+  "author": "Zheng Zhou",
+  "licence": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Butter_Garlic_Shrimp_(with_rice),_Haleiwa,_Hawaii.jpg",
+  "foods": [
+   "Garlic butter shrimp"
+  ]
+ },
  "adobong-pusit-4647": {
   "key": "adobong-pusit",
   "title": "File:Adobong pusit (Squid adobo, Philippines) 02.jpg",
@@ -904,6 +914,17 @@
   "url": "https://commons.wikimedia.org/wiki/File:Calamares_is_a_popular_dish_in_many_cuisines,_especially_in_Mediterranean_and_Filipino_food_cultures._It_consists_of_battered_and_deep-fried_squid_rings,_often_served_as_an_appetizer_or_snack.jpg",
   "foods": [
    "Calamares"
+  ]
+ },
+ "inihaw-pusit-5223": {
+  "key": "inihaw-pusit",
+  "title": "File:Inihaw na pusit Pampanga (Probinsya; 2023-08-25) E911a 01.jpg",
+  "author": "E911a",
+  "licence": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Inihaw_na_pusit_Pampanga_(Probinsya;_2023-08-25)_E911a_01.jpg",
+  "foods": [
+   "Inihaw na pusit",
+   "Gerry's Grill inihaw na pusit"
   ]
  },
  "ginataang-hipon-5830": {
@@ -934,6 +955,26 @@
   "url": "https://commons.wikimedia.org/wiki/File:Freshippo_steamed_mussels_with_garlic_sauce.jpg",
   "foods": [
    "Tahong, steamed"
+  ]
+ },
+ "baked-tahong-1921": {
+  "key": "baked-tahong",
+  "title": "File:Baked Tahong.jpg",
+  "author": "Kunokuno",
+  "licence": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Baked_Tahong.jpg",
+  "foods": [
+   "Baked tahong"
+  ]
+ },
+ "halaan-1877": {
+  "key": "halaan",
+  "title": "File:Halaan soup.jpg",
+  "author": "CNEcija12345",
+  "licence": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Halaan_soup.jpg",
+  "foods": [
+   "Halaan soup"
   ]
  },
  "kinilaw-3492": {
@@ -1075,6 +1116,17 @@
   "url": "https://commons.wikimedia.org/wiki/File:Cheesy_Yumburger.jpg",
   "foods": [
    "Jollibee Yumburger"
+  ]
+ },
+ "burger-steak-5996": {
+  "key": "burger-steak",
+  "title": "File:Burger Steak Supreme from Jollibee at The Outlets (2026-05-27).jpg",
+  "author": "Wide Awake!",
+  "licence": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Burger_Steak_Supreme_from_Jollibee_at_The_Outlets_(2026-05-27).jpg",
+  "foods": [
+   "Jollibee Burger Steak with rice, 2 pc",
+   "Jollibee Burger Steak with rice, 1 pc"
   ]
  },
  "peach-mango-4200": {
@@ -1289,6 +1341,16 @@
    "Atchara"
   ]
  },
+ "camote-6174": {
+  "key": "camote",
+  "title": "File:Boiled pumpkin with roasted sweet potato and vegetables.jpg",
+  "author": "Suleiman213",
+  "licence": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Boiled_pumpkin_with_roasted_sweet_potato_and_vegetables.jpg",
+  "foods": [
+   "Camote, boiled"
+  ]
+ },
  "corn-2466": {
   "key": "corn",
   "title": "File:CookedCornOnTheCob.JPG",
@@ -1297,6 +1359,16 @@
   "url": "https://commons.wikimedia.org/wiki/File:CookedCornOnTheCob.JPG",
   "foods": [
    "Corn on the cob"
+  ]
+ },
+ "potato-2627": {
+  "key": "potato",
+  "title": "File:Potato flowers 2016 G1.jpg",
+  "author": "George Chernilevsky",
+  "licence": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Potato_flowers_2016_G1.jpg",
+  "foods": [
+   "Potato, boiled"
   ]
  },
  "okra-2650": {
@@ -1419,6 +1491,16 @@
    "Watermelon"
   ]
  },
+ "melon-1845": {
+  "key": "melon",
+  "title": "File:Cantaloupe.jpg",
+  "author": "Renee Comet (Photographer)",
+  "licence": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Cantaloupe.jpg",
+  "foods": [
+   "Melon"
+  ]
+ },
  "orange-3653": {
   "key": "orange",
   "title": "File:Oranges - whole-halved-segment.jpg",
@@ -1427,6 +1509,16 @@
   "url": "https://commons.wikimedia.org/wiki/File:Oranges_-_whole-halved-segment.jpg",
   "foods": [
    "Orange"
+  ]
+ },
+ "ponkan-2397": {
+  "key": "ponkan",
+  "title": "File:Bayombong banner.jpg",
+  "author": "Shubert Ciencia from Nueva Ecija, Philippines",
+  "licence": "CC BY 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Bayombong_banner.jpg",
+  "foods": [
+   "Ponkan"
   ]
  },
  "pomelo-2015": {
@@ -1691,6 +1783,18 @@
    "Domino's pepperoni, hand-tossed"
   ]
  },
+ "cheese-pizza-5618": {
+  "key": "cheese-pizza",
+  "title": "File:Single slice of deep dish cheese pizza from Armand's.jpg",
+  "author": "Ser Amantio di Nicolao",
+  "licence": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Single_slice_of_deep_dish_cheese_pizza_from_Armand%27s.jpg",
+  "foods": [
+   "Pizza, cheese",
+   "Yellow Cab Four Cheese",
+   "S&R New York style cheese pizza"
+  ]
+ },
  "siopao-4622": {
   "key": "siopao",
   "title": "File:Steamed-Pork-Buns-BBQ Siopao-Asado-Recipe.webp",
@@ -1715,6 +1819,7 @@
    "Hen Lin siomai",
    "Master Siomai, 4 pc",
    "Siomai King, 4 pc",
+   "Master Siomai frozen Japanese siomai",
    "Siomai, pork, steamed"
   ]
  },
@@ -1880,6 +1985,17 @@
    "Popcorn, buttered"
   ]
  },
+ "polvoron-2770": {
+  "key": "polvoron",
+  "title": "File:Polvoron chronicles.jpg",
+  "author": "Elmer Centeno Guevarra",
+  "licence": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Polvoron_chronicles.jpg",
+  "foods": [
+   "Goldilocks polvoron",
+   "Polvoron"
+  ]
+ },
  "pastillas-4017": {
   "key": "pastillas",
   "title": "File:Pastillas made from carabao's milk.jpg",
@@ -1931,6 +2047,16 @@
    "Chowking halo-halo",
    "Jollibee halo-halo",
    "Halo-halo"
+  ]
+ },
+ "leche-flan-1836": {
+  "key": "leche-flan",
+  "title": "File:Leche Flan 01.jpg",
+  "author": "Marife.altabano",
+  "licence": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Leche_Flan_01.jpg",
+  "foods": [
+   "Leche flan"
   ]
  },
  "biko-2684": {
@@ -2091,6 +2217,16 @@
   "url": "https://commons.wikimedia.org/wiki/File:Ube_halaya,_Filipino_dessert.jpg",
   "foods": [
    "Ube halaya"
+  ]
+ },
+ "buko-pandan-2985": {
+  "key": "buko-pandan",
+  "title": "File:Buko Pandan Salad Recipe.jpg",
+  "author": "Joost Nusselder",
+  "licence": "CC BY 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Buko_Pandan_Salad_Recipe.jpg",
+  "foods": [
+   "Buko pandan salad"
   ]
  },
  "fruit-salad-3712": {
@@ -2275,6 +2411,17 @@
    "Orange juice"
   ]
  },
+ "mango-shake-1913": {
+  "key": "mango-shake",
+  "title": "File:Mango Shake 2.jpg",
+  "author": "MarvinBikolano",
+  "licence": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Mango_Shake_2.jpg",
+  "foods": [
+   "Fruitas fresh mango shake",
+   "Mango shake"
+  ]
+ },
  "latte-3013": {
   "key": "latte",
   "title": "File:Caffe Latte at Pulse Cafe.jpg",
@@ -2412,6 +2559,16 @@
   "url": "https://commons.wikimedia.org/wiki/File:Flickr_preppybyday_4786746354--Orange_chicken.jpg",
   "foods": [
    "Orange chicken"
+  ]
+ },
+ "beef-broccoli-2701": {
+  "key": "beef-broccoli",
+  "title": "File:Broccoli beef (5457397534).jpg",
+  "author": "jeffreyw",
+  "licence": "CC BY 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Broccoli_beef_(5457397534).jpg",
+  "foods": [
+   "Beef with broccoli"
   ]
  },
  "beef-hofan-2005": {
@@ -2682,6 +2839,16 @@
    "Pork ramen, tonkotsu"
   ]
  },
+ "udon-2557": {
+  "key": "udon",
+  "title": "File:Tempura-Udon-Nudeln.JPG",
+  "author": "Dr. Bernd Gross",
+  "licence": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Tempura-Udon-Nudeln.JPG",
+  "foods": [
+   "Tempura udon"
+  ]
+ },
  "yakisoba-1834": {
   "key": "yakisoba",
   "title": "File:Yakisoba - 01.jpg",
@@ -2740,6 +2907,16 @@
   "url": "https://commons.wikimedia.org/wiki/File:Sashimi_of_S%C3%A3o_Paulo.jpg",
   "foods": [
    "Salmon sashimi"
+  ]
+ },
+ "gyoza-2273": {
+  "key": "gyoza",
+  "title": "File:Gyoza no Antei - 3.jpg",
+  "author": "Enming Yan / 闫恩铭",
+  "licence": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Gyoza_no_Antei_-_3.jpg",
+  "foods": [
+   "Gyoza"
   ]
  },
  "takoyaki-1967": {
@@ -3107,6 +3284,17 @@
    "Fish and chips"
   ]
  },
+ "salmon-veg-8278": {
+  "key": "salmon-veg",
+  "title": "File:Liat Portal for Foodie Disorder - Homemade grilled salmon with butternut squash.jpg",
+  "author": "HaJunkiyada",
+  "licence": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Homemade_grilled_salmon_with_butternut_squash.jpg",
+  "foods": [
+   "Salmon, grilled",
+   "Grilled salmon with vegetables"
+  ]
+ },
  "buffalo-wings-2238": {
   "key": "buffalo-wings",
   "title": "File:Buffalo wings-01.jpg",
@@ -3255,6 +3443,16 @@
   "url": "https://commons.wikimedia.org/wiki/File:Almonds_-_in_shell,_shell_cracked_open,_shelled,_blanched.jpg",
   "foods": [
    "Almonds"
+  ]
+ },
+ "cashews-3321": {
+  "key": "cashews",
+  "title": "File:Roasted Cashew Nuts (52746470588).jpg",
+  "author": "Choo Yut Shing from Singapore, Singapore",
+  "licence": "CC BY 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Roasted_Cashew_Nuts_(52746470588).jpg",
+  "foods": [
+   "Cashews"
   ]
  },
  "green-tea-2922": {
@@ -3676,6 +3874,707 @@
   "url": "https://commons.wikimedia.org/wiki/File:Soju.jpg",
   "foods": [
    "Soju"
+  ]
+ },
+ "hotdog-red-2809": {
+  "key": "hotdog-red",
+  "title": "File:VocaDi-Diet,Fast food.jpeg",
+  "author": "Compiled by chris 論 (for the individual photographers see the sources section)",
+  "licence": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:VocaDi-Diet,Fast_food.jpeg",
+  "foods": [
+   "Tender Juicy hotdog, regular",
+   "Purefoods Tender Juicy Hotdog, classic",
+   "Purefoods Tender Juicy Hotdog, jumbo",
+   "Purefoods Tender Juicy Chicken Hotdog",
+   "CDO Idol Hotdog",
+   "CDO Bibbo Hotdog, classic",
+   "CDO Highlands Angus Beef Franks",
+   "CDO Chicken Franks",
+   "Virginia New Yorker Hotdog",
+   "Virginia Premium Hotdog",
+   "Virginia Chicken Hotdog",
+   "Swift Mighty Meaty Hotdog, jumbo",
+   "Swift Sweet n Juicy Hotdog",
+   "Mekeni Picnic Hotdog",
+   "Pampanga's Best Hotdog",
+   "Star Hotdog",
+   "Frabelle Hotdog"
+  ]
+ },
+ "nuggets-brand-2267": {
+  "key": "nuggets-brand",
+  "title": "File:Chicken Nuggets.jpg",
+  "author": "James Palinsad",
+  "licence": "CC BY-SA 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Chicken_Nuggets.jpg",
+  "foods": [
+   "McDo McNuggets, 6 pc",
+   "Frozen chicken nuggets",
+   "Purefoods Chicken Breast Nuggets",
+   "Purefoods Crazy Cut Nuggets",
+   "Purefoods Drummets chicken nuggets",
+   "CDO Chicken Nuggets, Crunchy",
+   "Swift Chicken Nuggets",
+   "Bounty Fresh Chicken Nuggets"
+  ]
+ },
+ "longganisa-brand-1740": {
+  "key": "longganisa-brand",
+  "title": "File:Longaniza.jpg",
+  "author": "No machine-readable author provided. Ardo Beltz assumed (based on copyright claims).",
+  "licence": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Longaniza.jpg",
+  "foods": [
+   "Longganisa, hamonado",
+   "Longganisa, garlic",
+   "Purefoods Chicken Longganisa",
+   "Purefoods Sweet Longganisa, pork",
+   "Purefoods Skinless Longganisa",
+   "Vigan longganisa, any brand",
+   "CDO Funtastyk Longganisa, sweet",
+   "Virginia Longganisa",
+   "Mekeni Skinless Longganisa",
+   "Pampanga's Best Longanisa",
+   "Argentina Garlic Pork Longanisa",
+   "Skinless longganisa, any brand",
+   "Chicken longganisa, any brand",
+   "Lucban longganisa, any brand"
+  ]
+ },
+ "tocino-brand-1429": {
+  "key": "tocino-brand",
+  "title": "File:Tocino.jpg",
+  "author": "Original uploaded by Kguirnela (Transfered by Diádoco )",
+  "licence": "CC BY 2.5",
+  "url": "https://commons.wikimedia.org/wiki/File:Tocino.jpg",
+  "foods": [
+   "Purefoods Honeycured Pork Tocino",
+   "Purefoods Chicken Tocino",
+   "CDO Funtastyk Young Pork Tocino",
+   "CDO Funtastyk Chicken Tocino",
+   "Virginia Tocino",
+   "Mekeni Pork Tocino",
+   "Pampanga's Best Pork Tocino",
+   "Pampanga's Best Chicken Tocino",
+   "Magnolia Chicken Tocino"
+  ]
+ },
+ "tapa-brand-6247": {
+  "key": "tapa-brand",
+  "title": "File:Beef tapa with steamed rice and sliced tomato and cucumber.jpg",
+  "author": "Efrenefren",
+  "licence": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Beef_tapa_with_steamed_rice_and_sliced_tomato_and_cucumber.jpg",
+  "foods": [
+   "Purefoods Beef Tapa",
+   "Pampanga's Best Beef Tapa"
+  ]
+ },
+ "bacon-brand-1801": {
+  "key": "bacon-brand",
+  "title": "File:Made20bacon.png",
+  "author": "Made20rder555",
+  "licence": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Made20bacon.png",
+  "foods": [
+   "Bacon",
+   "Wendy's Baconator",
+   "Purefoods Honeycured Bacon",
+   "Purefoods Bacon, classic",
+   "CDO Bacon",
+   "Virginia Bacon",
+   "Swift Bacon"
+  ]
+ },
+ "ham-brand-1252": {
+  "key": "ham-brand",
+  "title": "File:Ham (4).jpg",
+  "author": "Renee Comet (Photographer)",
+  "licence": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Ham_(4).jpg",
+  "foods": [
+   "Purefoods Sweet Ham",
+   "Purefoods Chicken Ham",
+   "Purefoods Fiesta Ham",
+   "CDO Sweet Ham",
+   "CDO Holiday Ham",
+   "King Sue Sweet Ham"
+  ]
+ },
+ "burger-patty-2328": {
+  "key": "burger-patty",
+  "title": "File:Hamburger patty.jpg",
+  "author": "Lucas , cropped from PDphoto.org",
+  "licence": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Hamburger_patty.jpg",
+  "foods": [
+   "Purefoods Beef Burger Patty",
+   "CDO Ulam Burger, regular",
+   "CDO Crispy Ulam Burger",
+   "CDO Ulam Burger, cheesy"
+  ]
+ },
+ "siomai-brand-3862": {
+  "key": "siomai-brand",
+  "title": "File:Yellow dim sum in steamer basket.jpg",
+  "author": "Mshuang2",
+  "licence": "CC0",
+  "url": "https://commons.wikimedia.org/wiki/File:Yellow_dim_sum_in_steamer_basket.jpg",
+  "foods": [
+   "Chowking siomai chao fan",
+   "Chowking siomai, 4 pc",
+   "Hen Lin siomai",
+   "Master Siomai, 4 pc",
+   "Siomai King, 4 pc",
+   "Purefoods Pork Siomai",
+   "CDO Pork Siomai",
+   "Mekeni Pork Siomai",
+   "Frozen pork siomai, any brand",
+   "Siomai House frozen pork siomai",
+   "Master Siomai frozen Japanese siomai",
+   "Siomai, pork, steamed",
+   "Siomai, fried"
+  ]
+ },
+ "shanghai-brand-3743": {
+  "key": "shanghai-brand",
+  "title": "File:Lumpiang Shanghai (Philippines).jpg",
+  "author": "Arnold Gatilao",
+  "licence": "CC BY 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Lumpiang_Shanghai_(Philippines).jpg",
+  "foods": [
+   "Purefoods Lumpiang Shanghai",
+   "All Time Lumpiang Shanghai"
+  ]
+ },
+ "chorizo-2135": {
+  "key": "chorizo",
+  "title": "File:Chorizos P6021974.jpg",
+  "author": "Amasuela-Luis Lafuente Agudín",
+  "licence": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Chorizos_P6021974.jpg",
+  "foods": [
+   "King Sue Chinese Chorizo",
+   "King Sue Chorizo de Macau"
+  ]
+ },
+ "kikiam-brand-1824": {
+  "key": "kikiam-brand",
+  "title": "File:Wuxiang zz.jpg",
+  "author": "Chensiyuan",
+  "licence": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Wuxiang_zz.jpg",
+  "foods": [
+   "Mekeni Kikiam",
+   "Frabelle Kikiam",
+   "Kikiam"
+  ]
+ },
+ "fishball-brand-3283": {
+  "key": "fishball-brand",
+  "title": "File:Processed seafood clipped.jpg",
+  "author": "Wee Keat Chin",
+  "licence": "CC BY 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Processed_seafood_clipped.jpg",
+  "foods": [
+   "Frabelle Fish Balls",
+   "Lobster balls",
+   "Cheese-filled fish roll or crab ball"
+  ]
+ },
+ "mandu-4776": {
+  "key": "mandu",
+  "title": "File:만두.jpg",
+  "author": "Raven9722",
+  "licence": "CC0",
+  "url": "https://commons.wikimedia.org/wiki/File:%EB%A7%8C%EB%91%90.jpg",
+  "foods": [
+   "Bibigo Mandu dumpling"
+  ]
+ },
+ "gyoza-brand-2273": {
+  "key": "gyoza-brand",
+  "title": "File:Gyoza no Antei - 3.jpg",
+  "author": "Enming Yan / 闫恩铭",
+  "licence": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Gyoza_no_Antei_-_3.jpg",
+  "foods": [
+   "Ajinomoto Gyoza",
+   "Gyoza"
+  ]
+ },
+ "wonton-brand-2752": {
+  "key": "wonton-brand",
+  "title": "File:Pork Steamed Wontons.jpg",
+  "author": "Sumit Surai",
+  "licence": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Pork_Steamed_Wontons.jpg",
+  "foods": [
+   "CP Shrimp Wonton"
+  ]
+ },
+ "bangus-raw-2081": {
+  "key": "bangus-raw",
+  "title": "File:Chanos chanos.jpg",
+  "author": "Elisabeth Morcel",
+  "licence": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Chanos_chanos.jpg",
+  "foods": [
+   "Fisher Farms Bangus Belly, marinated",
+   "Fisher Farms Boneless Bangus, unseasoned",
+   "Sarangani Bay Boneless Bangus",
+   "Sarangani Bay Bangus Belly"
+  ]
+ },
+ "fish-fingers-3244": {
+  "key": "fish-fingers",
+  "title": "File:Fishfinger classic fried 2.jpg",
+  "author": "Superbass",
+  "licence": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Fishfinger_classic_fried_2.jpg",
+  "foods": [
+   "Breaded fish fillet, frozen",
+   "Fish fingers, frozen"
+  ]
+ },
+ "fries-frozen-1848": {
+  "key": "fries-frozen",
+  "title": "File:French Fries.JPG",
+  "author": "StockSnap",
+  "licence": "CC0",
+  "url": "https://commons.wikimedia.org/wiki/File:French_Fries.JPG",
+  "foods": [
+   "Crinkle-cut fries, frozen"
+  ]
+ },
+ "hash-5176": {
+  "key": "hash",
+  "title": "File:Mmm... sliders and deep fried hash browns (7958927842).jpg",
+  "author": "jeffreyw",
+  "licence": "CC BY 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Mmm..._sliders_and_deep_fried_hash_browns_(7958927842).jpg",
+  "foods": [
+   "Hash brown patty, frozen"
+  ]
+ },
+ "popcorn-chicken-3207": {
+  "key": "popcorn-chicken",
+  "title": "File:KFC Popcorn Chicken (12956064765).jpg",
+  "author": "Mike Mozart from Funny YouTube, USA",
+  "licence": "CC BY 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:KFC_Popcorn_Chicken_(12956064765).jpg",
+  "foods": [
+   "Chicken popcorn, frozen"
+  ]
+ },
+ "corned-brand-2411": {
+  "key": "corned-brand",
+  "title": "File:Cooked corned beef.JPG",
+  "author": "BrokenSphere",
+  "licence": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Cooked_corned_beef.JPG",
+  "foods": [
+   "Argentina Corned Beef",
+   "Purefoods Corned Beef",
+   "Libby's Corned Beef",
+   "Delimondo Corned Beef, ranch style",
+   "Delimondo Corned Beef, garlic and chili",
+   "Palm Corned Beef",
+   "Highlands Gold Corned Beef",
+   "CDO Karne Norte",
+   "Swift Corned Beef",
+   "555 or Winner Carne Norte",
+   "Purefoods Chunkee Corned Beef"
+  ]
+ },
+ "luncheon-5016": {
+  "key": "luncheon",
+  "title": "File:13-08-31-wien-redaktionstreffen-EuT-by-Bi-frie-168.jpg",
+  "author": "Bi-frie ( talk )",
+  "licence": "CC BY 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:13-08-31-wien-redaktionstreffen-EuT-by-Bi-frie-168.jpg",
+  "foods": [
+   "Spam Lite",
+   "Maling Luncheon Meat",
+   "Argentina Luncheon Meat",
+   "Purefoods Luncheon Meat",
+   "CDO Chinese-style Luncheon Meat"
+  ]
+ },
+ "liver-spread-2334": {
+  "key": "liver-spread",
+  "title": "File:RenoLiverSpread.jpg",
+  "author": "Markoolio97",
+  "licence": "CC0",
+  "url": "https://commons.wikimedia.org/wiki/File:RenoLiverSpread.jpg",
+  "foods": [
+   "Reno Liver Spread",
+   "Argentina Liver Spread"
+  ]
+ },
+ "sardines-brand-4005": {
+  "key": "sardines-brand",
+  "title": "File:16-07-2017 Can of Sardines, Alva, Portugal.JPG",
+  "author": "Kolforn ( Kolforn ) I'd appreciate if you could mail me (Kolforn@gmail.com) if you want to use this picture out of the W",
+  "licence": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:16-07-2017_Can_of_Sardines,_Alva,_Portugal.JPG",
+  "foods": [
+   "Ligo Sardines, tomato sauce",
+   "Mega Sardines, tomato sauce",
+   "Young's Town Sardines, tomato sauce",
+   "555 Sardines, tomato sauce",
+   "Master Sardines, tomato sauce"
+  ]
+ },
+ "canton-brand-5713": {
+  "key": "canton-brand",
+  "title": "File:Lucky Me! Pancit Canton instant noodles (Philippines).jpg",
+  "author": "Obsidian Soul",
+  "licence": "CC0",
+  "url": "https://commons.wikimedia.org/wiki/File:Lucky_Me!_Pancit_Canton_instant_noodles_(Philippines).jpg",
+  "foods": [
+   "Instant pancit canton",
+   "Lucky Me Pancit Canton, original, 80 g",
+   "Lucky Me Pancit Canton, original, 60 g",
+   "Lucky Me Pancit Canton, kalamansi",
+   "Lucky Me Pancit Canton, chilimansi",
+   "Lucky Me Pancit Canton, sweet and spicy",
+   "Lucky Me Pancit Canton, extra hot chili",
+   "Payless Xtra Big Pancit Canton, original",
+   "Payless Xtra Big Pancit Canton, xtra hot",
+   "Payless Xtra Big Pancit Canton, kalamansi",
+   "Payless Pancit Canton, regular",
+   "Quickchow Pancit Canton"
+  ]
+ },
+ "yakisoba-brand-1834": {
+  "key": "yakisoba-brand",
+  "title": "File:Yakisoba - 01.jpg",
+  "author": "Quercus acuta",
+  "licence": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Yakisoba_-_01.jpg",
+  "foods": [
+   "Nissin Yakisoba, spicy chicken",
+   "Nissin Yakisoba, savory beef"
+  ]
+ },
+ "indomie-3426": {
+  "key": "indomie",
+  "title": "File:Indomie Mie Goreng Iga Penyet 1.JPG",
+  "author": "Gunawan Kartapranata",
+  "licence": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Indomie_Mie_Goreng_Iga_Penyet_1.JPG",
+  "foods": [
+   "Indomie Mi Goreng"
+  ]
+ },
+ "tomyum-noodle-3218": {
+  "key": "tomyum-noodle",
+  "title": "File:Mama instant noodle block.jpg",
+  "author": "Takeaway",
+  "licence": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Mama_instant_noodle_block.jpg",
+  "foods": [
+   "Mama tom yum noodles"
+  ]
+ },
+ "shin-7893": {
+  "key": "shin",
+  "title": "File:辛ラーメン.jpg",
+  "author": "加茂川の民",
+  "licence": "CC0",
+  "url": "https://commons.wikimedia.org/wiki/File:%E8%BE%9B%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3.jpg",
+  "foods": [
+   "Nongshim Shin Ramyun"
+  ]
+ },
+ "neoguri-3017": {
+  "key": "neoguri",
+  "title": "File:Neoguri Ramyeon 2 (7423224368).jpg",
+  "author": "geraldford from Seattle, USA",
+  "licence": "CC BY-SA 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Neoguri_Ramyeon_2_(7423224368).jpg",
+  "foods": [
+   "Nongshim Neoguri, spicy"
+  ]
+ },
+ "chapagetti-3297": {
+  "key": "chapagetti",
+  "title": "File:Nongshim Chapagetti 20201120 003.jpg",
+  "author": "Mobius6",
+  "licence": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Nongshim_Chapagetti_20201120_003.jpg",
+  "foods": [
+   "Nongshim Chapagetti"
+  ]
+ },
+ "buldak-2542": {
+  "key": "buldak",
+  "title": "File:Buldak Ramen 20210114 004.jpg",
+  "author": "Mobius6",
+  "licence": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Buldak_Ramen_20210114_004.jpg",
+  "foods": [
+   "Samyang Buldak, original",
+   "Samyang Buldak, carbonara"
+  ]
+ },
+ "bibimmyeon-2830": {
+  "key": "bibimmyeon",
+  "title": "File:Bibim myeon by yosshi.jpg",
+  "author": "yosshi",
+  "licence": "CC BY-SA 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Bibim_myeon_by_yosshi.jpg",
+  "foods": [
+   "Paldo Bibimmen"
+  ]
+ },
+ "sotanghon-dry-2400": {
+  "key": "sotanghon-dry",
+  "title": "File:Cooked dangmyeon.jpg",
+  "author": "토리랑",
+  "licence": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Cooked_dangmyeon.jpg",
+  "foods": [
+   "Vermicelli or sotanghon, dry"
+  ]
+ },
+ "bihon-dry-2296": {
+  "key": "bihon-dry",
+  "title": "File:Rice vermicelli.jpg",
+  "author": "Popo le Chien",
+  "licence": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Rice_vermicelli.jpg",
+  "foods": [
+   "Dried rice noodles, bihon"
+  ]
+ },
+ "kropek-2404": {
+  "key": "kropek",
+  "title": "File:Fried Krupuk Udang.JPG",
+  "author": "Midori",
+  "licence": "CC BY 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Fried_Krupuk_Udang.JPG",
+  "foods": [
+   "Fishda fish crackers",
+   "Oishi prawn crackers, spicy",
+   "Tempura snack, Regent",
+   "Lala fish crackers",
+   "Kropek, cooked",
+   "Oishi prawn crackers"
+  ]
+ },
+ "corn-chips-3487": {
+  "key": "corn-chips",
+  "title": "File:Fritos on a white background.jpg",
+  "author": "Mx. Granger",
+  "licence": "CC0",
+  "url": "https://commons.wikimedia.org/wiki/File:Fritos_on_a_white_background.jpg",
+  "foods": [
+   "Chippy",
+   "Clover Chips",
+   "Mr. Chips",
+   "Tostillas",
+   "Pic-A",
+   "Taquitos",
+   "Clover Chips, barbecue",
+   "Tomi corn chips",
+   "Granny Goose Kornets",
+   "Granny Goose Tortillos"
+  ]
+ },
+ "puff-snack-5062": {
+  "key": "puff-snack",
+  "title": "File:No Name cheese flavour twists, Canada, detail 02.jpg",
+  "author": "Chris Woodrich",
+  "licence": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:No_Name_cheese_flavour_twists,_Canada,_detail_02.jpg",
+  "foods": [
+   "Oishi Kirei",
+   "Oishi Rinbee",
+   "Cheezy corn crunch",
+   "Cheese Ring",
+   "Regent Cheese Balls",
+   "Regent Sweet Corn"
+  ]
+ },
+ "ridged-chips-3242": {
+  "key": "ridged-chips",
+  "title": "File:Reducedfatrufflesonplate.JPG",
+  "author": "Mercurywoodrose",
+  "licence": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Reducedfatrufflesonplate.JPG",
+  "foods": [
+   "Oishi Ridges",
+   "Oishi Gourmet Picks",
+   "Jack n Jill Potato Chips"
+  ]
+ },
+ "potato-sticks-1848": {
+  "key": "potato-sticks",
+  "title": "File:French Fries.JPG",
+  "author": "StockSnap",
+  "licence": "CC0",
+  "url": "https://commons.wikimedia.org/wiki/File:French_Fries.JPG",
+  "foods": [
+   "Oishi Potato Fries"
+  ]
+ },
+ "chicharon-pack-5433": {
+  "key": "chicharon-pack",
+  "title": "File:El Coyote Market & Deli - February 2023 - Sarah Stierch 02.jpg",
+  "author": "Missvain",
+  "licence": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:El_Coyote_Market_%26_Deli_-_February_2023_-_Sarah_Stierch_02.jpg",
+  "foods": [
+   "Oishi Cracklings, salt and vinegar",
+   "Marty's Cracklin', plain salted",
+   "Marty's Cracklin', salt and vinegar",
+   "Marty's Cracklin', spicy",
+   "Chicharon, packed"
+  ]
+ },
+ "pretzel-snack-2805": {
+  "key": "pretzel-snack",
+  "title": "File:BrezelnSalz02 (cropped).JPG",
+  "author": "Sundar1",
+  "licence": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:BrezelnSalz02_(cropped).JPG",
+  "foods": [
+   "Pretzels, Jack n Jill"
+  ]
+ },
+ "rice-cracker-2876": {
+  "key": "rice-cracker",
+  "title": "File:Arare rice crackers-0415.jpg",
+  "author": "Raimond Spekking",
+  "licence": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Arare_rice_crackers-0415.jpg",
+  "foods": [
+   "Snacku rice crackers"
+  ]
+ },
+ "mixed-nuts-2997": {
+  "key": "mixed-nuts",
+  "title": "File:Mixed nuts small white1.jpg",
+  "author": "User:Melchoir",
+  "licence": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Mixed_nuts_small_white1.jpg",
+  "foods": [
+   "Ding Dong mixed nuts"
+  ]
+ },
+ "cracker-nuts-3892": {
+  "key": "cracker-nuts",
+  "title": "File:Seaweed flavored crispy peanuts.jpg",
+  "author": "Fumikas Sagisavas",
+  "licence": "CC0",
+  "url": "https://commons.wikimedia.org/wiki/File:Seaweed_flavored_crispy_peanuts.jpg",
+  "foods": [
+   "Nagaraya cracker nuts",
+   "Sugo peanuts"
+  ]
+ },
+ "peanut-snack-3343": {
+  "key": "peanut-snack",
+  "title": "File:Roasted Peanuts with shell.jpg",
+  "author": "Sanjay Acharya",
+  "licence": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Roasted_Peanuts_with_shell.jpg",
+  "foods": [
+   "Growers peanuts",
+   "Happy peanuts"
+  ]
+ },
+ "cornick-2409": {
+  "key": "cornick",
+  "title": "File:Cancha corn snack.jpg",
+  "author": "ProjectManhattan",
+  "licence": "CC0",
+  "url": "https://commons.wikimedia.org/wiki/File:Cancha_corn_snack.jpg",
+  "foods": [
+   "Boy Bawang Cornick, 100 g pack",
+   "Corn Bits",
+   "Boy Bawang cornick"
+  ]
+ },
+ "dried-mango-3839": {
+  "key": "dried-mango",
+  "title": "File:Манго сушеное.jpg",
+  "author": "Pannet",
+  "licence": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D0%BD%D0%B3%D0%BE_%D1%81%D1%83%D1%88%D0%B5%D0%BD%D0%BE%D0%B5.jpg",
+  "foods": [
+   "Dried mangoes"
+  ]
+ },
+ "banana-chip-4825": {
+  "key": "banana-chip",
+  "title": "File:Chips de bananes de São Tomé-et-Príncipe.jpg",
+  "author": "Ji-Elle",
+  "licence": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Chips_de_bananes_de_S%C3%A3o_Tom%C3%A9-et-Pr%C3%ADncipe.jpg",
+  "foods": [
+   "Banana chips"
+  ]
+ },
+ "soda-cracker-2292": {
+  "key": "soda-cracker",
+  "title": "File:Saltine-Crackers.JPG",
+  "author": "Evan-Amos",
+  "licence": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Saltine-Crackers.JPG",
+  "foods": [
+   "Skyflakes Fit",
+   "Skyflakes, garlic or onion",
+   "Magic Flakes",
+   "Hansel crackers, plain"
+  ]
+ },
+ "wafer-stick-5080": {
+  "key": "wafer-stick",
+  "title": "File:Picknick sticks, black and white split (13405981225).jpg",
+  "author": "Bodo",
+  "licence": "CC BY 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Picknick_sticks,_black_and_white_split_(13405981225).jpg",
+  "foods": [
+   "Oishi Wafu or wafer sticks",
+   "Stick-O wafer sticks",
+   "SuperStix"
+  ]
+ },
+ "wafer-bar-1840": {
+  "key": "wafer-bar",
+  "title": "File:Akbar Mashti.JPG",
+  "author": "IDangerMouse",
+  "licence": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Akbar_Mashti.JPG",
+  "foods": [
+   "Combi or Choco Mucho wafer",
+   "Beng-Beng",
+   "Wafrets or wafer cream"
+  ]
+ },
+ "marie-2161": {
+  "key": "marie",
+  "title": "File:Galleta María.jpg",
+  "author": "Diádoco , Bucephala",
+  "licence": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Galleta_Mar%C3%ADa.jpg",
+  "foods": [
+   "Marie biscuit"
+  ]
+ },
+ "breadstick-2681": {
+  "key": "breadstick",
+  "title": "File:2016 1129 Turin Grissini.jpg",
+  "author": "Takeaway",
+  "licence": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:2016_1129_Turin_Grissini.jpg",
+  "foods": [
+   "Oishi Bread Pan",
+   "Bread Stix"
   ]
  }
 }

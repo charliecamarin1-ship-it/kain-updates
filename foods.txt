@@ -105,6 +105,7 @@ Bistek Tagalog|1 serving, 120 g|310|8|28|18|beef steak onion baka ulam|bistek-26
 Beef pochero|1 cup|350|22|24|18|putsero baka ulam|pochero-1585.jpg
 Beef papaitan|1 bowl|230|5|25|12|kambing goat baka ulam|papaitan-1838.jpg
 Beef giniling|1 cup|310|12|24|18|ground beef baka ulam|giniling-2512.jpg
+Beef with broccoli|1 cup|280|12|24|15|baka|beef-broccoli-2701.jpg
 Beef sinigang|1 bowl|310|13|26|17|baka ulam|sinigang-3128.jpg
 Beef shawarma|1 wrap|420|38|21|20|pita|shawarma-1711.jpg
 Kalderetang kambing|1 cup|320|13|29|17|goat ulam|caldereta-2804.jpg
@@ -118,14 +119,19 @@ Fried tilapia|1 medium fish|230|2|30|11|isda ulam prito|fried-tilapia-5399.jpg
 Inihaw na tilapia|1 medium fish|180|2|34|4|grilled isda ulam|grilled-tilapia-3613.jpg
 Paksiw na isda|1 serving|170|3|24|7|vinegar fish ulam|paksiw-3790.jpg
 Escabeche|1 serving|290|17|26|13|sweet sour fish isda ulam|escabeche-3757.jpg
+Garlic butter shrimp|1 cup|260|4|28|15|hipon|butter-shrimp-5178.jpg
 Adobong pusit|1 cup|220|7|26|9|squid ulam|adobong-pusit-4647.jpg
 Calamares|1 cup|290|18|20|15|fried squid pusit|calamares-8760.jpg
+Inihaw na pusit|1 medium|190|6|28|5|grilled squid|inihaw-pusit-5223.jpg
 Ginataang hipon|1 cup|300|8|25|19|shrimp coconut ulam|ginataang-hipon-5830.jpg
 Steamed crab|1 medium|120|0|25|2|alimango alimasag|crab-4283.jpg
 Tahong, steamed|1 cup shelled|170|7|24|4.5|mussels|tahong-5031.jpg
+Baked tahong|6 pieces|230|6|14|17|mussels cheese|baked-tahong-1921.jpg
+Halaan soup|1 bowl|110|5|17|2.5|clams tulya|halaan-1877.jpg
 Kinilaw na isda|1 cup|170|7|27|4|raw fish ceviche tanigue|kinilaw-3492.jpg
 Tuyo|2 pieces|60|0|10|2|dried fish|tuyo-2203.jpg
 Daing or tinapa|1 piece|150|0|22|7|smoked dried fish|daing-2203.jpg
+Salmon, grilled|100 g|206|0|22|12.5|isda|salmon-veg-8278.jpg
 
 #noodles|Noodles & pasta
 Pancit canton|1 cup|270|34|11|10|noodles|pancit-canton-3404.jpg
@@ -141,6 +147,7 @@ Filipino spaghetti|1 cup|330|46|12|11|sweet style pasta|filipino-spaghetti-2780.
 Carbonara, creamy|1 cup|430|42|14|23|pasta|carbonara-6670.jpg
 Baked macaroni|1 cup|400|42|17|18|pasta|baked-mac-4528.jpg
 Lasagna|1 slice|380|32|20|19|pasta|lasagna-2625.jpg
+Instant pancit canton|1 pack, 60 g|280|34|6|13|lucky me calamansi chilimansi sweet spicy extra hot @label|canton-brand-5713.jpg
 
 #veg|Vegetables
 Pinakbet|1 cup|140|14|7|6.5|gulay ulam|pinakbet-2938.jpg
@@ -160,7 +167,9 @@ Lumpiang hubad|1 cup|150|15|6|7.5|gulay|lumpiang-hubad-3093.jpg
 Gising-gising|1 cup|250|11|9|20|sigarilyas gata gulay ulam|gising-gising-2176.jpg
 Tofu, plain|100 g|80|2|9|4.5|tokwa|tofu-3994.jpg
 Atchara|1/4 cup|50|12|0.4|0.1|pickled papaya|atchara-1385.jpg
+Camote, boiled|1 medium|115|27|2|0.1|kamote sweet potato|camote-6174.jpg
 Corn on the cob|1 medium|100|21|3.5|1.5|mais nilaga|corn-2466.jpg
+Potato, boiled|1 medium|130|30|3|0.2|patatas|potato-2627.jpg
 Okra, boiled|1 cup|35|7|3|0.3|gulay|okra-2650.jpg
 Cauliflower, steamed|1 cup|29|5|2|0.6|gulay|cauliflower-1925.jpg
 Carrots, raw|1 medium|25|6|0.6|0.1|gulay karot|carrots-3821.jpg
@@ -175,7 +184,9 @@ Banana, latundan|1 small|75|19|1|0.2|saging|latundan-2852.jpg
 Mango, ripe|1 medium, flesh|200|50|3|1.3|mangga|mango-3538.jpg
 Pineapple|1 cup|82|22|0.9|0.2|pinya|pineapple-1219.jpg
 Watermelon|1 cup|46|11|0.9|0.2|pakwan|watermelon-5479.jpg
+Melon|1 cup|54|13|1.3|0.3|cantaloupe|melon-1845.jpg
 Orange|1 medium|62|15|1.2|0.2|dalandan kahel|orange-3653.jpg
+Ponkan|1 medium|50|13|0.8|0.3|mandarin kiat|ponkan-2397.jpg
 Pomelo|1 cup|72|18|1.4|0.1|suha|pomelo-2015.jpg
 Grapes|1 cup|104|27|1|0.2|ubas|grapes-3455.jpg
 Guava|1 medium|37|8|1.4|0.5|bayabas|guava-2361.jpg
@@ -193,6 +204,8 @@ Strawberries|1 cup|49|12|1|0.5||strawberries-5294.jpg
 #fast|Fast food
 Jollibee Jolly Spaghetti|1 US-size serving, 411 g|610|76|23|23||jolly-spaghetti-3426.jpg
 Jollibee Yumburger|1 burger, US recipe|360|30|13|21|yum burger|yumburger-2412.jpg
+Jollibee Burger Steak with rice, 2 pc|1 meal|570|56|24|28|burgersteak|burger-steak-5996.jpg
+Jollibee Burger Steak with rice, 1 pc|1 meal, estimate|385|50|14|14|burgersteak|burger-steak-5996.jpg
 Jollibee Jolly Crispy Fries, regular|1 US regular|340|41|4|18|french fries|fries-1848.jpg
 Jollibee Peach Mango Pie|1 piece|270|40|3|11||peach-mango-4200.jpg
 McDo Chicken McDo|1 piece, no rice|300|11|22|18|mcdonalds fried chicken|fried-chicken-2382.jpg
@@ -212,6 +225,7 @@ Mang Inasal chicken pecho with rice|1 meal, 1 cup rice|570|50|45|20|inasal breas
 Mang Inasal pork barbecue|1 stick|165|8|13|9|bbq|bbq-5542.jpg
 Mang Inasal extra rice|1 cup|205|45|4|0.4|unli rice|white-rice-1488.jpg
 Mang Inasal halo-halo|1 small|330|60|6|7||halo-halo-1630.jpg
+Chowking siomai chao fan|1 plate|700|90|24|27|fried rice|siomai-brand-3862.jpg
 Chowking chicken|1 piece|216|7|18|13|fried|fried-chicken-2382.jpg
 Chowking siopao|1 piece|386|58|14|11|asado bola|siopao-4622.jpg
 Chowking siomai, 4 pc|4 pieces|210|12|12|12.5|pork dumpling|siomai-3862.jpg
@@ -222,6 +236,7 @@ KFC Original Recipe, thigh|1 piece|280|8|19|19|chicken|fried-chicken-2382.jpg
 KFC chicken breast|1 piece|390|11|39|21||fried-chicken-2382.jpg
 KFC mashed potato with gravy|1 regular|120|19|2|4||mashed-potato-3260.jpg
 Pizza, pepperoni|1 slice, medium|290|32|13|12|pizza hut dominos shakeys|pepperoni-1743.jpg
+Pizza, cheese|1 slice, medium|260|32|11|10|pizza hut dominos shakeys|cheese-pizza-5618.jpg
 Burger King Whopper|1 burger|660|49|28|40||whopper-4421.jpg
 Burger King Whopper Jr|1 burger|330|30|15|17||whopper-4421.jpg
 Angel's Burger classic|1 burger, estimate|280|32|11|12|street|burger-2034.jpg
@@ -259,7 +274,7 @@ Army Navy soft tacos|2 pieces|380|32|23|18|mexican|tacos-4832.jpg
 Army Navy freedom fries|1 regular|380|48|5|18|french|fries-1848.jpg
 Army Navy libertea|1 glass, 16 oz|140|35|0|0|iced tea|
 Yellow Cab New York's Finest|1 slice of 10 inch|240|25|11|11|pizza|
-Yellow Cab Four Cheese|1 slice of 10 inch|230|25|10|10|pizza|
+Yellow Cab Four Cheese|1 slice of 10 inch|230|25|10|10|pizza|cheese-pizza-5618.jpg
 Yellow Cab Manhattan Meatlovers|1 slice of 10 inch|270|25|13|13|pizza|pepperoni-1743.jpg
 Yellow Cab Charlie Chan pasta|1 regular|720|84|28|30|chicken noodles|
 Yellow Cab hot wings|6 pieces|540|12|38|38|chicken manok|buffalo-wings-2238.jpg
@@ -273,12 +288,12 @@ Pizza Hut baked ziti|1 serving|560|64|22|24|pasta|
 Pizza Hut spaghetti bolognese|1 serving|480|70|17|14.5|pasta|
 Domino's pepperoni, hand-tossed|1 slice, medium|210|25|9|8.5|pizza|pepperoni-1743.jpg
 Angel's Pizza creamy spinach dip pizza|1 slice, medium|260|28|10|12|pizza|
-S&R New York style cheese pizza|1 slice of 18 inch|680|76|34|27|pizza snr|
+S&R New York style cheese pizza|1 slice of 18 inch|680|76|34|27|pizza snr|cheese-pizza-5618.jpg
 S&R combo pizza|1 slice of 18 inch|760|78|38|33|pizza snr|
 S&R fried chicken|1 piece|390|14|30|24|manok snr|fried-chicken-2382.jpg
 Costco-style hotdog in bun|1 sandwich|550|46|22|31|snr s&r beef|
 Gerry's Grill sizzling sisig|1 cup|490|6|29|39|pork|sisig-3436.jpg
-Gerry's Grill inihaw na pusit|1 medium|200|7|29|5.5|squid|
+Gerry's Grill inihaw na pusit|1 medium|200|7|29|5.5|squid|inihaw-pusit-5223.jpg
 Gerry's Grill beef kare-kare|1 cup|450|15|29|31|baka|kare-kare-1512.jpg
 Mesa crispchon|2 wraps|340|24|14|21|lechon pork|
 Mesa sisig in a pouch|1 cup|480|7|27|38|pork|sisig-3436.jpg
@@ -299,7 +314,7 @@ Goldilocks fresh lumpia ubod|1 piece|240|34|7|8.5|lumpiang sariwa|lumpiang-sariw
 Goldilocks dinuguan|1 cup|320|5|25|22|pork|dinuguan-2431.jpg
 Goldilocks mocha roll|1 slice|270|38|4|11.5|cake|
 Goldilocks mamon|1 piece|210|29|4|8.5|cake|mamon-3341.jpg
-Goldilocks polvoron|1 piece|110|14|2|5||
+Goldilocks polvoron|1 piece|110|14|2|5||polvoron-2770.jpg
 Red Ribbon Black Forest cake|1 slice|360|47|4|17|chocolate|black-forest-2608.jpg
 Red Ribbon Dedication cake|1 slice|350|52|4|14|chocolate mocha|
 Red Ribbon mango cake|1 slice|340|45|4|16|mangga|
@@ -427,7 +442,7 @@ Tiger Sugar brown sugar boba milk|1 cup, 16 oz|460|78|7|13|milk tea|
 Dakasi or Infinitea milk tea|1 medium, 16 oz|350|64|3|9|boba|milk-tea-1715.jpg
 Mixue ice cream cone|1 cone|190|32|4|5||
 Mixue lemonade|1 cup, 24 oz|180|45|0|0|lemon|
-Fruitas fresh mango shake|1 regular, 16 oz|250|54|3|3|mangga|
+Fruitas fresh mango shake|1 regular, 16 oz|250|54|3|3|mangga|mango-shake-1913.jpg
 Buko Juan or buko shake|1 regular, 16 oz|260|42|3|9|coconut|
 Jamba mango smoothie|1 small, 16 oz|280|66|3|1|juice|
 
@@ -463,7 +478,7 @@ Spam classic|2 oz, 56 g|180|1|7|16|luncheon meat|spam-1625.jpg
 Vienna sausage|1 small can, 130 g|300|4|13|26|libbys|
 Frozen chicken nuggets|5 pieces, 90 g|250|15|13|15|purefoods magnolia|nuggets-2267.jpg
 Frozen lumpiang shanghai|5 pieces, 100 g|280|20|9|18||shanghai-3743.jpg
-Tender Juicy hotdog, regular|1 piece, 45 g|130|4|5|10|purefoods|
+Tender Juicy hotdog, regular|1 piece, 33 g|74|2|4.5|5.5|purefoods @label|hotdog-red-2809.jpg
 Cheesedog|1 piece, 65 g|190|6|7|15.5|purefoods|
 Crab sticks|3 pieces, 45 g|45|7|3|0.4|kani|crab-stick-1606.jpg
 Cheddar cheese|1 slice, 28 g|115|1|7|9.5|keso|cheddar-2387.jpg
@@ -484,6 +499,186 @@ Kombucha|1 bottle, 330 ml|60|14|0|0||kombucha-2273.jpg
 Soju|1 bottle, 360 ml|400|0|0|0|jinro alcohol|soju-1226.jpg
 Flavored soju|1 bottle, 360 ml|360|36|0|0|jinro alcohol|
 Smirnoff Mule or alcopop|1 bottle, 330 ml|210|34|0|0|alcohol|
+
+#frozen|Frozen & processed, by brand
+Purefoods Tender Juicy Hotdog, classic|1 piece, 33 g|74|2|4.5|5.5|tj frozen @label|hotdog-red-2809.jpg
+Purefoods Tender Juicy Hotdog, jumbo|1 piece, 62 g|139|4|8|10|tj frozen @label|hotdog-red-2809.jpg
+Purefoods Tender Juicy Cheesedog, jumbo|1 piece, 62 g|124|2|6.2|8.3|tj frozen hotdog @label|
+Purefoods Tender Juicy Cheeseballs|30 g|71|3|3|5|tj frozen hotdog @label|
+Purefoods Tender Juicy Chicken Hotdog|1 piece, 33 g|66|3|4|4.2|tj frozen|hotdog-red-2809.jpg
+Purefoods Chicken Breast Nuggets|3 pieces, 66 g|142|9|9|8|frozen @label|nuggets-brand-2267.jpg
+Purefoods Crazy Cut Nuggets|4 pieces, 67 g|132|10|7|7|frozen chicken @label|nuggets-brand-2267.jpg
+Purefoods Drummets chicken nuggets|3 pieces, 66 g|145|10|8|8|frozen|nuggets-brand-2267.jpg
+Purefoods Chicken Longganisa|1 piece, 32 g|59|5|3|3|frozen @label|longganisa-brand-1740.jpg
+Purefoods Sweet Longganisa, pork|2 pieces, 70 g|210|10|10|14.5|frozen hamonado|longganisa-brand-1740.jpg
+Purefoods Skinless Longganisa|2 pieces, 60 g|170|10|8|11|frozen|longganisa-brand-1740.jpg
+Purefoods Honeycured Pork Tocino|100 g|200|18|15|7.5|frozen|tocino-brand-1429.jpg
+Purefoods Chicken Tocino|100 g|170|18|15|4.5|frozen|tocino-brand-1429.jpg
+Purefoods Beef Tapa|1 serving, 56 g|84|4|11|2.5|frozen|tapa-brand-6247.jpg
+Purefoods Sweet Ham|2 slices, 50 g|75|5|7|3||ham-brand-1252.jpg
+Purefoods Chicken Ham|2 slices|64|3|7|2.5||ham-brand-1252.jpg
+Purefoods Honeycured Bacon|3 slices, 45 g|150|1|6|13.5||bacon-brand-1801.jpg
+Purefoods Bacon, classic|3 slices, 45 g|155|0.5|6|14||bacon-brand-1801.jpg
+Purefoods Beef Burger Patty|1 patty, 56 g|140|5|7|10|frozen|burger-patty-2328.jpg
+Purefoods Pork Siomai|4 pieces, 72 g|150|11|8|8|frozen dimsum|siomai-brand-3862.jpg
+Purefoods Lumpiang Shanghai|4 pieces, 80 g|170|17|7|8|frozen|shanghai-brand-3743.jpg
+Purefoods Embutido|2 slices, 60 g|125|8|7|7|frozen|
+Purefoods Fiesta Ham|2 slices, 60 g|100|6|9|4.5|christmas|ham-brand-1252.jpg
+Vigan longganisa, any brand|2 pieces, 60 g|185|4|9|15|frozen|longganisa-brand-1740.jpg
+CDO Idol Hotdog|1 jumbo piece, 55 g|100|3|8|6|frozen|hotdog-red-2809.jpg
+CDO Idol Cheesedog|1 jumbo piece, 55 g|100|3|8|6|frozen hotdog @label|
+CDO Bibbo Hotdog, classic|1 piece, 32 g|70|2.5|4|5|frozen|hotdog-red-2809.jpg
+CDO Bibbo Cheesedog, classic|1 piece, 32 g|71|2|4|5.5|frozen hotdog|
+CDO Highlands Angus Beef Franks|1 piece, 75 g|215|3|9|19|frozen hotdog|hotdog-red-2809.jpg
+CDO Ulam Burger, regular|1 patty, 55 g|130|6|7|8.5|frozen beef @label|burger-patty-2328.jpg
+CDO Crispy Ulam Burger|1 patty, 55 g|190|14|4|13|frozen @label|burger-patty-2328.jpg
+CDO Ulam Burger, cheesy|1 patty, 55 g|135|6|7|9|frozen beef|burger-patty-2328.jpg
+CDO Funtastyk Young Pork Tocino|100 g|200|19|14|7.5|frozen|tocino-brand-1429.jpg
+CDO Funtastyk Chicken Tocino|100 g|170|18|14|4.5|frozen|tocino-brand-1429.jpg
+CDO Funtastyk Longganisa, sweet|2 pieces, 70 g|210|11|10|14|frozen hamonado|longganisa-brand-1740.jpg
+CDO Sweet Ham|2 slices, 50 g|75|5|7|3||ham-brand-1252.jpg
+CDO Holiday Ham|2 slices, 60 g|105|6|9|5|christmas|ham-brand-1252.jpg
+CDO Bacon|3 slices, 45 g|155|1|6|14||bacon-brand-1801.jpg
+CDO Chicken Nuggets, Crunchy|4 pieces, 70 g|155|11|8|8.5|frozen|nuggets-brand-2267.jpg
+CDO Chicken Franks|1 piece, 45 g|90|4|5|6|frozen hotdog|hotdog-red-2809.jpg
+CDO Pork Siomai|4 pieces, 72 g|150|11|8|8|frozen dimsum|siomai-brand-3862.jpg
+Virginia New Yorker Hotdog|1 piece, 55 g|140|1|9|11|frozen @label|hotdog-red-2809.jpg
+Virginia Premium Hotdog|1 serving, about 55 g|150|2|7|12|frozen @label|hotdog-red-2809.jpg
+Virginia Cheesedog, jumbo|1 piece, 55 g|145|3|7|11.5|frozen hotdog|
+Virginia Chicken Hotdog|1 piece, 45 g|90|3|5|6.5|frozen|hotdog-red-2809.jpg
+Virginia Tocino|100 g|195|19|14|7|frozen|tocino-brand-1429.jpg
+Virginia Longganisa|2 pieces, 70 g|210|9|10|14.5|frozen|longganisa-brand-1740.jpg
+Virginia Bacon|3 slices, 45 g|150|1|6|13.5||bacon-brand-1801.jpg
+Swift Mighty Meaty Hotdog, jumbo|1 serving, about 60 g|110|7|8|5|frozen @label|hotdog-red-2809.jpg
+Swift Sweet n Juicy Hotdog|1 piece, 40 g|95|4|4|7|frozen|hotdog-red-2809.jpg
+Swift Chicken Nuggets|4 pieces, 70 g|155|11|8|8.5|frozen|nuggets-brand-2267.jpg
+Swift Bacon|3 slices, 45 g|155|1|6|14||bacon-brand-1801.jpg
+Mekeni Picnic Hotdog|1 piece, 30 g|62|3|2.5|4.5|frozen|hotdog-red-2809.jpg
+Mekeni Kikiam|5 pieces, 75 g|150|15|6|7.5|frozen street food|kikiam-brand-1824.jpg
+Mekeni Pork Tocino|100 g|200|19|14|7.5|frozen|tocino-brand-1429.jpg
+Mekeni Skinless Longganisa|2 pieces, 60 g|170|10|8|11|frozen|longganisa-brand-1740.jpg
+Mekeni Pork Siomai|4 pieces, 72 g|155|11|8|8.5|frozen dimsum|siomai-brand-3862.jpg
+Pampanga's Best Pork Tocino|113 g|190|15|18|7|frozen pampangas @label|tocino-brand-1429.jpg
+Pampanga's Best Longanisa|2 pieces, 75 g|280|6|12|22|frozen pampangas longganisa @label|longganisa-brand-1740.jpg
+Pampanga's Best Chicken Tocino|113 g|185|17|19|4.5|frozen pampangas|tocino-brand-1429.jpg
+Pampanga's Best Beef Tapa|100 g|180|6|21|8|frozen pampangas|tapa-brand-6247.jpg
+Pampanga's Best Hotdog|1 piece, 45 g|110|4|5|8.5|frozen pampangas|hotdog-red-2809.jpg
+Argentina Garlic Pork Longanisa|2 pieces, 85 g|230|5|13|17.5|frozen longganisa|longganisa-brand-1740.jpg
+Skinless longganisa, any brand|2 pieces, 60 g|170|10|8|11|frozen|longganisa-brand-1740.jpg
+King Sue Sweet Ham|2 slices, 50 g|80|5|8|3||ham-brand-1252.jpg
+King Sue Chinese Chorizo|1 piece, 30 g|125|3|6|10|chorizo de bilbao|chorizo-2135.jpg
+King Sue Chorizo de Macau|1 piece, 30 g|130|4|6|10||chorizo-2135.jpg
+Star Hotdog|1 piece, 40 g|95|4|4|7|frozen|hotdog-red-2809.jpg
+Frabelle Kikiam|5 pieces, 75 g|145|15|7|6.5|frozen street food|kikiam-brand-1824.jpg
+Frabelle Hotdog|1 piece, 40 g|95|4|4|7|frozen|hotdog-red-2809.jpg
+Frabelle Fish Balls|10 pieces, 55 g|90|13|5.5|1.8|frozen street food|fishball-brand-3283.jpg
+Bounty Fresh Chicken Nuggets|4 pieces, 70 g|155|11|9|8.5|frozen|nuggets-brand-2267.jpg
+Bounty Fresh Chicken Breast Fillet|100 g|120|0|23|2.6|frozen raw manok|
+Bounty Fresh Chicken Thigh Fillet|100 g|190|0|18|13|frozen raw manok|
+Magnolia Chicken Breast Fillet|100 g|120|0|23|2.6|frozen raw manok|
+Breaded chicken cut, frozen|100 g|220|10|17|12.5|frozen timplados manok|
+Magnolia Chicken Tocino|100 g|175|17|15|5|frozen timplados|tocino-brand-1429.jpg
+Chicken longganisa, any brand|2 pieces, 70 g|140|10|9|7|frozen|longganisa-brand-1740.jpg
+Lucban longganisa, any brand|3 pieces, 75 g|250|4|12|20.5|frozen garlic|longganisa-brand-1740.jpg
+All Time Lumpiang Shanghai|3 pieces, 60 g|140|18|7|4|frozen @label|shanghai-brand-3743.jpg
+Frozen pork siomai, any brand|4 pieces, 72 g|155|11|8|8.5|frozen|siomai-brand-3862.jpg
+Siomai House frozen pork siomai|4 pieces, 72 g|155|11|8|8.5|frozen dimsum|siomai-brand-3862.jpg
+Master Siomai frozen Japanese siomai|4 pieces, 80 g|170|12|9|9|frozen dimsum|siomai-3862.jpg
+Bibigo Mandu dumpling|4 pieces, 100 g|210|26|9|8|frozen korean|mandu-4776.jpg
+Ajinomoto Gyoza|5 pieces, 100 g|190|21|7|8.5|frozen japanese|gyoza-brand-2273.jpg
+CP Shrimp Wonton|6 pieces, 72 g|105|13|7|2.5|frozen dumpling|wonton-brand-2752.jpg
+Fisher Farms Bangus Belly, marinated|100 g|210|2|18|14.5|frozen milkfish|bangus-raw-2081.jpg
+Fisher Farms Boneless Bangus, unseasoned|100 g|160|0|20|9|frozen milkfish|bangus-raw-2081.jpg
+Sarangani Bay Boneless Bangus|100 g|165|0|20|9.5|frozen milkfish|bangus-raw-2081.jpg
+Sarangani Bay Bangus Belly|100 g|230|0|17|18|frozen milkfish|bangus-raw-2081.jpg
+Cream dory fillet|100 g|90|0|15|3|frozen fish pangasius|
+Breaded fish fillet, frozen|2 pieces, 100 g|190|18|11|8|fish|fish-fingers-3244.jpg
+Fish fingers, frozen|4 pieces, 100 g|195|19|11|8.5|fish sticks|fish-fingers-3244.jpg
+Crinkle-cut fries, frozen|100 g|140|22|2|5|potato mccain simplot|fries-frozen-1848.jpg
+McCain Smiles|5 pieces, 85 g|170|24|2|7.5|frozen potato|
+Hash brown patty, frozen|1 patty, 64 g|120|15|1|6.5|potato|hash-5176.jpg
+Chicken popcorn, frozen|100 g|220|16|13|11.5||popcorn-chicken-3207.jpg
+Korean fish cake, frozen|100 g|140|15|11|4|eomuk odeng|
+Lobster balls|5 pieces, 75 g|105|11|7|3.7|frozen hotpot|fishball-brand-3283.jpg
+Cheese-filled fish roll or crab ball|5 pieces, 75 g|120|10|7|5.8|frozen hotpot|fishball-brand-3283.jpg
+Street tempura sticks, frozen|5 pieces, 75 g|130|18|5|4.2|street food|
+Squid rings, breaded, frozen|100 g|200|21|10|8.5|calamares|
+Pork tonkatsu, breaded, frozen|1 piece, 100 g|230|14|16|12||
+Chicken cordon bleu, frozen|1 piece, 120 g|260|14|20|13.5|manok|
+
+#canned|Canned goods, by brand
+Argentina Corned Beef|1/4 cup, 55 g|110|1|12|6|canned carne norte @label|corned-brand-2411.jpg
+Purefoods Corned Beef|50 g|105|0.5|12|6.2|canned @label|corned-brand-2411.jpg
+Libby's Corned Beef|56 g|130|0.5|14|7|canned @label|corned-brand-2411.jpg
+Delimondo Corned Beef, ranch style|56 g|120|0|10|9|canned|corned-brand-2411.jpg
+Delimondo Corned Beef, garlic and chili|56 g|111|0|10|8|canned|corned-brand-2411.jpg
+Palm Corned Beef|56 g|130|0|13|8.5|canned|corned-brand-2411.jpg
+Highlands Gold Corned Beef|56 g|125|1|12|8|canned cdo|corned-brand-2411.jpg
+CDO Karne Norte|1 can, 175 g|182|12.5|18.7|6.2|canned corned beef @label|corned-brand-2411.jpg
+Swift Corned Beef|56 g|100|2|10|6|canned|corned-brand-2411.jpg
+555 or Winner Carne Norte|1 can, 150 g|190|13|15|8.5|canned corned beef|corned-brand-2411.jpg
+Spam Lite|2 oz, 56 g|110|1|9|8|luncheon meat|luncheon-5016.jpg
+Maling Luncheon Meat|2 slices, 56 g|120|4|7|8|canned @label|luncheon-5016.jpg
+Argentina Luncheon Meat|2 slices, 56 g|149|3|6|13|canned @label|luncheon-5016.jpg
+Purefoods Luncheon Meat|2 slices, 54 g|113|3|7|8|canned|luncheon-5016.jpg
+CDO Chinese-style Luncheon Meat|2 slices, 56 g|150|4|6|12.5|canned|luncheon-5016.jpg
+Argentina Meat Loaf|56 g|80|12|2|3|canned @label|
+Argentina Beef Loaf|56 g|80|9|4|3.5|canned|
+CDO Beef Loaf|56 g|90|8|4|4.7|canned|
+Reno Liver Spread|2 tablespoons, 30 g|75|3|3|5.5||liver-spread-2334.jpg
+Argentina Liver Spread|1/4 cup, 51 g|100|7|4|6.5||liver-spread-2334.jpg
+Ligo Sardines, tomato sauce|1 can, 155 g|166|8|17|7|canned @label|sardines-brand-4005.jpg
+Mega Sardines, tomato sauce|1 can, 155 g|141|5.6|17|5.6|canned @label|sardines-brand-4005.jpg
+Young's Town Sardines, tomato sauce|1 can, 155 g|119|2|16.5|4.1|canned @label|sardines-brand-4005.jpg
+555 Sardines, tomato sauce|1 can, 155 g|150|6|16|6.5|canned|sardines-brand-4005.jpg
+Master Sardines, tomato sauce|1 can, 155 g|150|6|16|6.5|canned|sardines-brand-4005.jpg
+Saba mackerel or squid, canned|1 can, 155 g|210|2|24|11.5|canned|
+Century Tuna Flakes in Oil|56 g|100|2|7|7|canned @label|
+Century Tuna Lite, in oil|56 g|90|8|9|2.5|canned|
+Century Tuna, hot and spicy|56 g|90|2|8|5.5|canned|
+Century Tuna Flakes in Water|56 g|50|1|11|0.4|canned|
+555 Tuna Flakes in Oil|100 g|120|2|14|6|canned @label|
+555 Tuna, adobo or caldereta|1 can, 155 g|190|11|18|8|canned|
+San Marino Corned Tuna|1 can, 150 g|230|5|24|12.5|canned|
+Purefoods Chunkee Corned Beef|56 g|115|1|12|7|canned|corned-brand-2411.jpg
+Pork and beans|1/2 cup|130|25|6|1|canned hunts ram|
+Whole corn kernels, canned|1/2 cup|80|17|2|0.8|del monte mais|
+
+#instant|Instant noodles, by brand
+Lucky Me Pancit Canton, original, 80 g|1 pack, 80 g|370|47|8|16|instant @label|canton-brand-5713.jpg
+Lucky Me Pancit Canton, original, 60 g|1 pack, 60 g|280|34|6|12.5|instant|canton-brand-5713.jpg
+Lucky Me Pancit Canton, kalamansi|1 pack, 60 g|280|35|6|12|instant calamansi @label|canton-brand-5713.jpg
+Lucky Me Pancit Canton, chilimansi|1 pack, 60 g|280|34|6|13|instant @label|canton-brand-5713.jpg
+Lucky Me Pancit Canton, sweet and spicy|1 pack, 80 g|360|50|8|14|instant|canton-brand-5713.jpg
+Lucky Me Pancit Canton, extra hot chili|1 pack, 75 g|298|50|9|7|instant @label|canton-brand-5713.jpg
+Lucky Me Beef Mami|1 pack, 55 g|240|33|5|9.5|instant noodle soup|
+Lucky Me Chicken Mami|1 pack, 55 g|240|33|5|9.5|instant noodle soup|
+Lucky Me La Paz Batchoy|1 pack, 55 g|240|33|5|9.5|instant noodle soup|
+Lucky Me Lomi|1 pack, 65 g|260|40|6|8.5|instant noodle soup|
+Lucky Me Bulalo|1 pack, 55 g|240|33|5|9.5|instant noodle soup|
+Lucky Me Go Cup Supreme|1 cup, 70 g|310|42|7|12.5|instant cup noodles|
+Payless Xtra Big Pancit Canton, original|1 pack, 130 g|600|74|12|30|instant @label|canton-brand-5713.jpg
+Payless Xtra Big Pancit Canton, xtra hot|1 pack, 130 g|600|72|12|29|instant|canton-brand-5713.jpg
+Payless Xtra Big Pancit Canton, kalamansi|1 pack, 130 g|600|74|13|28|instant calamansi|canton-brand-5713.jpg
+Payless Pancit Canton, regular|1 pack, 65 g|300|37|6.5|14|instant|canton-brand-5713.jpg
+Nissin Yakisoba, spicy chicken|1 pack, 59 g|270|36|6|12|instant pancit canton @label|yakisoba-brand-1834.jpg
+Nissin Yakisoba, savory beef|1 pack, 59 g|270|35|5|13|instant pancit canton|yakisoba-brand-1834.jpg
+Nissin Ramen, beef or chicken|1 pack, 55 g|245|33|5|10|instant mami|
+Quickchow Pancit Canton|1 pack, 65 g|295|38|6|13|instant|canton-brand-5713.jpg
+Quickchow Mami|1 pack, 55 g|240|33|5|9.5|instant noodle soup|
+Ho-Mi Mami|1 pack, 55 g|240|33|5|9.5|instant noodle soup|
+Indomie Mi Goreng|1 pack, 80 g|380|53|8|15|instant pancit canton|indomie-3426.jpg
+Mama tom yum noodles|1 pack, 55 g|250|33|5|11|instant thai shrimp|tomyum-noodle-3218.jpg
+Nongshim Shin Ramyun|1 pack, 120 g|500|79|10|16.5|instant korean ramyeon|shin-7893.jpg
+Nongshim Neoguri, spicy|1 pack, 120 g|490|78|9|15.5|instant korean ramyeon|neoguri-3017.jpg
+Nongshim Chapagetti|1 pack, 140 g|610|96|11|20|instant korean jajangmyeon|chapagetti-3297.jpg
+Ottogi Jin Ramen, mild|1 pack, 120 g|500|79|10|16|instant korean ramyeon|
+Samyang Buldak, original|1 pack, 140 g|530|85|12|16|instant korean spicy|buldak-2542.jpg
+Samyang Buldak, carbonara|1 pack, 130 g|550|82|12|19|instant korean spicy|buldak-2542.jpg
+Paldo Bibimmen|1 pack, 130 g|520|82|10|17|instant korean cold noodles|bibimmyeon-2830.jpg
+Vermicelli or sotanghon, dry|50 g|175|43|0.1|0|glass noodles|sotanghon-dry-2400.jpg
+Royal or White King pancit canton, dry|100 g|360|72|12|2.5|flour sticks excellent|
+Dried rice noodles, bihon|50 g|180|41|3|0.3|excellent super q|bihon-dry-2296.jpg
 
 #chinese|Chinese
 Yang chow fried rice|1 cup|290|42|9|9.5|yangchow chinese kanin|yangchow-5349.jpg
@@ -519,12 +714,14 @@ Katsudon|1 bowl|820|92|35|34|japanese pork rice|katsudon-1827.jpg
 Chicken katsu curry|1 plate|860|100|34|35|japanese rice manok|katsu-curry-2675.jpg
 Oyakodon|1 bowl|640|80|33|20|japanese chicken egg rice|oyakodon-1824.jpg
 Pork ramen, tonkotsu|1 bowl|650|64|30|30|japanese noodles|tonkotsu-ramen-2147.jpg
+Tempura udon|1 bowl|480|70|17|14|japanese noodles|udon-2557.jpg
 Yakisoba|1 plate|520|66|19|20|japanese noodles|yakisoba-1834.jpg
 Ebi tempura|3 pieces|230|17|12|12.5|japanese shrimp hipon|tempura-1672.jpg
 California maki|8 pieces|300|44|8|9.5|japanese sushi roll|california-roll-3066.jpg
 Salmon nigiri sushi|2 pieces|120|15|7|3.5|japanese|salmon-nigiri-2770.jpg
 Tuna sashimi|5 pieces|130|0|29|1|japanese|tuna-sashimi-2770.jpg
 Salmon sashimi|5 pieces|180|0|20|11|japanese|salmon-sashimi-2770.jpg
+Gyoza|5 pieces|230|24|10|10.5|japanese dumpling|gyoza-2273.jpg
 Takoyaki|6 pieces|310|34|11|14.5|japanese octopus ball|takoyaki-1967.jpg
 Okonomiyaki|1 piece|540|50|23|27|japanese pancake|okonomiyaki-2148.jpg
 Bento box|1 box|750|92|32|28|japanese|bento-3655.jpg
@@ -566,6 +763,7 @@ Hummus|1/4 cup|100|9|5|5.5|persian chickpea|hummus-2904.jpg
 Aglio olio|1 plate|480|62|12|20|italian pasta|aglio-olio-1901.jpg
 Spaghetti bolognese|1 plate|560|70|28|18|italian pasta|bolognese-4953.jpg
 Fish and chips|1 plate|720|66|33|36|isda|fish-chips-3092.jpg
+Grilled salmon with vegetables|1 plate|380|12|36|21|isda|salmon-veg-8278.jpg
 Buffalo wings|6 pieces|480|6|40|32.5|chicken manok|buffalo-wings-2238.jpg
 Burrito|1 piece|580|66|26|23.5|mexican|burrito-1456.jpg
 Tacos, beef|2 pieces|340|28|19|17|mexican|tacos-4832.jpg
@@ -580,6 +778,7 @@ Chocolate chip cookie|1 large|220|30|2|10.5|biskwit|cookie-2423.jpg
 Brownie|1 piece|240|32|3|11.5|chocolate|brownie-2385.jpg
 Granola|1/2 cup|250|33|6|11|cereal|granola-3653.jpg
 Almonds|1 oz, 28 g|164|6|6|14|nuts|almonds-5952.jpg
+Cashews|1 oz, 28 g|157|9|5|12|kasoy nuts|cashews-3321.jpg
 Green tea, plain|1 cup|2|0|0.5|0|tsaa|green-tea-2922.jpg
 Matcha latte|1 medium, 16 oz|240|34|9|7.5|green tea|matcha-latte-6497.jpg
 
@@ -589,29 +788,133 @@ Turon|1 piece|180|32|1.5|6|banana roll merienda|turon-2217.jpg
 Turon with langka|1 piece|200|36|1.5|6|merienda|turon-2217.jpg
 Camote cue|1 stick|270|54|2|6|kamote merienda|camote-cue-4060.jpg
 Maruya|1 piece|190|32|2|6.5|banana fritter merienda|maruya-4830.jpg
-Fish ball|10 pieces|150|18|6|6|street food|fish-ball-5414.jpg
-Squid ball|5 pieces|120|11|6|6|street food|squid-ball-4515.jpg
-Kikiam|5 pieces|180|18|7|9|street food|kikiam-1824.jpg
+Fish ball|10 pieces, 55 g|146|18.3|5.7|5.6|street food @label|fish-ball-5414.jpg
+Squid ball|4 pieces, 60 g|160|20|6.2|6.1|street food @label|squid-ball-4515.jpg
+Kikiam|5 pieces, 40 g|93|9.4|1.7|5.4|street food @label|kikiam-1824.jpg
+Chicken ball|5 pieces|130|10|7|7|street food|
+Cheese stick|5 pieces|200|16|6|12.5|street food dynamite|
 Dynamite lumpia|2 pieces|190|13|7|12|sili cheese|dynamite-6737.jpg
 Siomai, pork, steamed|4 pieces|210|12|12|12.5|dumpling|siomai-3862.jpg
+Siomai, fried|4 pieces|270|16|12|17|dumpling|siomai-brand-3862.jpg
 Siopao asado|1 piece|310|48|11|8|pork bun|siopao-4622.jpg
 Siopao bola-bola|1 piece|330|45|13|11|pork bun|siopao-4622.jpg
 Empanada|1 piece|290|29|9|15.5|ilocos vigan|empanada-2366.jpg
 Okoy or ukoy|1 piece|180|16|6|10.5|shrimp fritter|okoy-5154.jpg
 French fries|1 medium serving|330|42|4|16|potato|fries-1848.jpg
 Nachos with cheese|1 serving|350|36|8|19.5||nachos-2079.jpg
+Corn dog|1 piece|330|32|10|18|hotdog|
 Binatog|1 cup|250|43|5|7|corn coconut|binatog-3627.jpg
 Mais con yelo|1 glass|260|50|6|5|corn ice|mais-con-yelo-2028.jpg
+Skyflakes crackers|1 pack, 25 g|120|16|2|5|biscuit @label|
+Fita crackers|1 pack, 30 g|150|20|2|7|biscuit|
+Hansel sandwich|1 pack, 31 g|160|21|2|7|biscuit mocha @label|
+Rebisco crackers|1 pack, 33 g|150|22|3|5|biscuit|
+Cream-O|1 pack, 30 g|145|21|1.5|6|cookie biscuit|
 Oreo|3 cookies|160|25|1|7|cookie biscuit|oreo-2339.jpg
+Piattos|1 small pack, 40 g|200|26|2|9|chips cheese @label|
+Nova|1 small pack, 40 g|187|28|4|6.7|jack n jill multigrain chips @label|
+Chippy|1 small pack, 27 g|153|14.4|1.8|9.9|jack n jill corn chips @label|corn-chips-3487.jpg
+V-Cut|1 small pack, 25 g|140|13|1|9|chips potato|
+Clover Chips|1 small pack, 26 g|139|15.6|0.9|8.7|leslies cheese @label|corn-chips-3487.jpg
+Fishda fish crackers|30 g|150|19|1|8|oishi fish kropeck kropek crackers chips isda @label|kropek-2404.jpg
+Oishi prawn crackers, spicy|30 g|130|22|2|4|chips hipon @label|kropek-2404.jpg
+Oishi Kirei|30 g|140|22|2|4.5|yummy flakes shrimp chips @label|puff-snack-5062.jpg
+Oishi Rinbee|1 small pack, 20 g|90|15|1|3|rin-bee cheese sticks chips @label|puff-snack-5062.jpg
+Oishi Pillows, chocolate|1 pack, 38 g|177|26.6|2.5|7.6|choco filled crackers @label|
+Oishi Pillows, ube|1 pack, 38 g|177|26.6|2.5|7.6|filled crackers|
+Oishi Ridges|30 g|160|16|2|10|potato chips|ridged-chips-3242.jpg
+Oishi Gourmet Picks|30 g|155|17|2|9|potato chips|ridged-chips-3242.jpg
+Oishi Potato Fries|30 g|150|19|1|7.5|chips tomato ketchup|potato-sticks-1848.jpg
+Oishi Bread Pan|1 small pack, 24 g|115|15|2|5|toasted bread garlic cheese|breadstick-2681.jpg
+Oishi Onion Rings|30 g|145|20|1|7|chips|
+Oishi Cracklings, salt and vinegar|30 g|155|17|2|8.5|chicharon chips|chicharon-pack-5433.jpg
+Oishi Wafu or wafer sticks|1 pack, 24 g|120|16|1|5.5|chocolate|wafer-stick-5080.jpg
+Marty's Cracklin', plain salted|30 g|160|15|3|9|oishi vegetarian chicharon martys @label|chicharon-pack-5433.jpg
+Marty's Cracklin', salt and vinegar|1 pack, 26 g|139|14|3|8|oishi vegetarian chicharon martys @label|chicharon-pack-5433.jpg
+Marty's Cracklin', spicy|30 g|160|15|3|9|oishi vegetarian chicharon martys|chicharon-pack-5433.jpg
+Roller Coaster|1 small pack, 24 g|128|13.6|1.6|7.2|jack n jill potato rings chips @label|
+Mr. Chips|30 g|160|18|2|9|jack n jill nacho cheese corn mister|corn-chips-3487.jpg
+Tostillas|30 g|150|18|2|8|jack n jill nacho corn chips|corn-chips-3487.jpg
+Pic-A|30 g|150|18|2|7.5|jack n jill piattos nova tostillas mix chips pica|corn-chips-3487.jpg
+Jack n Jill Potato Chips|30 g|160|15|2|10.5|chips|ridged-chips-3242.jpg
+Pretzels, Jack n Jill|1 small pack, 24 g|100|18|2|2|chocolate knots pretzel|pretzel-snack-2805.jpg
+Taquitos|30 g|150|18|2|8|jack n jill corn chips|corn-chips-3487.jpg
+Clover Chips, barbecue|30 g|160|18|1|9|leslies corn @label|corn-chips-3487.jpg
+Cheezy corn crunch|30 g|160|17|2|9|leslies cheesy outrageously @label|puff-snack-5062.jpg
+Cheese Ring|30 g|155|18|1.5|8.5|regent chips|puff-snack-5062.jpg
+Regent Cheese Balls|30 g|155|18|1.5|8.5|chips|puff-snack-5062.jpg
+Regent Sweet Corn|30 g|155|18|1.5|8.5|chips mais|puff-snack-5062.jpg
+Tempura snack, Regent|30 g|145|19|1.5|7|chips prawn|kropek-2404.jpg
+Tomi corn chips|30 g|155|18|1.5|8.5|sweet corn|corn-chips-3487.jpg
+Granny Goose Kornets|30 g|155|18|1.5|8.5|corn chips|corn-chips-3487.jpg
+Granny Goose Tortillos|30 g|150|18|2|8|corn chips|corn-chips-3487.jpg
+Moby caramel puffs|30 g|140|23|1|5|nutri snack chocolate chips|
+Snacku rice crackers|30 g|145|20|1.5|6.5|vegetable chips|rice-cracker-2876.jpg
+Lala fish crackers|30 g|150|19|1|8|chips kropek|kropek-2404.jpg
+Kropek, cooked|1 cup, about 20 g|105|12|1|6|prawn crackers fried|kropek-2404.jpg
+Muncher green peas|30 g|135|16|5|5.5|snack|
+Ding Dong mixed nuts|1 small pack, 30 g|155|13|5|9.5|mani cornick green peas|mixed-nuts-2997.jpg
+Nagaraya cracker nuts|30 g|150|15|4|8|mani peanuts garlic adobo|cracker-nuts-3892.jpg
+Growers peanuts|30 g|180|6|8|15|mani garlic|peanut-snack-3343.jpg
+Happy peanuts|1 small pack, 20 g|115|4|5|9.5|mani|peanut-snack-3343.jpg
+Sugo peanuts|30 g|150|15|4|8|mani cracker nuts|cracker-nuts-3892.jpg
+Boy Bawang Cornick, 100 g pack|100 g|480|64|8|20|corn nuts|cornick-2409.jpg
+Corn Bits|30 g|145|19|2|7|cornick|cornick-2409.jpg
+Chicharon, packed|30 g|165|0.5|18|10|pork rinds lapids|chicharon-pack-5433.jpg
+Dried mangoes|1 small pack, 40 g|130|32|0.5|0.2|7d mangga|dried-mango-3839.jpg
+Banana chips|30 g|155|18|0.7|10|saging|banana-chip-4825.jpg
+Tamarind candy|2 pieces, 20 g|70|17|0.3|0.2|sampalok|
+Skyflakes Fit|1 pack, 25 g|116|17|2|4|crackers biscuit @label|soda-cracker-2292.jpg
+Skyflakes, garlic or onion|1 pack, 25 g|120|16|2|5|crackers biscuit|soda-cracker-2292.jpg
+Magic Flakes|1 pack, 28 g|129|18|3|5|crackers biscuit @label|soda-cracker-2292.jpg
+Magic Creams|1 pack, 28 g|140|19|2|6|crackers sandwich biscuit|
+Rebisco cream sandwich|1 pack, 32 g|155|22|2|6.5|biscuit peanut butter chocolate strawberry|
+Combi or Choco Mucho wafer|1 bar, 32 g|165|20|2|8.5|chocolate rebisco|wafer-bar-1840.jpg
+Presto Creams, peanut butter|1 pack, 30 g|145|20|2.5|6|biscuit sandwich|
+Hansel crackers, plain|1 pack, 28 g|130|19|2|5|biscuit|soda-cracker-2292.jpg
+Fudgee Barr, chocolate|1 bar, 42 g|180|22|2|9|cake cupcake|
+Lemon Square Cheesecake|1 piece, 30 g|115|16|2|4.5|cake|
+Lemon Square Whatta Tops|1 piece, 35 g|145|20|1.5|6.5|cupcake cake|
+Dowee Donut|1 piece, 44 g|190|25|2|9|cake chocolate|
+Quake Overload|1 piece, 30 g|130|18|1.5|6|cake|
+Inipit, Lemon Square|1 piece, 32 g|120|18|2|4.5|cake custard|
+Stick-O wafer sticks|4 pieces, 25 g|120|18|1|5|chocolate|wafer-stick-5080.jpg
+Beng-Beng|1 bar, 26 g|135|16|1.5|7|chocolate wafer|wafer-bar-1840.jpg
+Cloud 9 Classic|1 bar, 28 g|135|18|2|6|chocolate jack n jill|
+Goya chocolate bar|1 bar, 35 g|185|21|2|10.5||
+Flat Tops|5 pieces, 25 g|130|15|1|7.5|chocolate ricoa|
+Curly Tops|5 pieces, 25 g|130|15|1|7.5|chocolate ricoa|
+Hany milk chocolate|2 pieces, 18 g|90|10|2|5|choc nut peanut|
+Marie biscuit|1 pack, 30 g|130|23|2|3.5|fibisco|marie-2161.jpg
+Hi-Ro|1 pack, 32 g|155|22|1.5|7|chocolate cookie sandwich fibisco|
+Bread Stix|1 pack, 30 g|130|21|3|3.8|biscuit garlic|breadstick-2681.jpg
+Wafrets or wafer cream|1 pack, 25 g|130|16|1|7|biscuit superstix|wafer-bar-1840.jpg
+SuperStix|3 pieces, 25 g|120|18|1|5|wafer sticks chocolate|wafer-stick-5080.jpg
+Egg cracklets or Butter Coconut|1 pack, 30 g|140|21|2|5.5|biscuit nissin|
+Boy Bawang cornick|1 small pack, 25 g|120|16|2|5|corn nuts|cornick-2409.jpg
+Oishi prawn crackers|1 small pack, 24 g|104|19|1.6|2.8|chips @label|kropek-2404.jpg
 Potato chips|1 oz, 28 g|152|15|2|10|lays pringles|potato-chips-1988.jpg
+Peanuts, fried with garlic|1/4 cup|210|7|9|18|mani adobo|
+Boiled peanuts|1/2 cup|140|10|7|9|mani nilaga|
 Popcorn, buttered|2 cups|160|16|2|10||popcorn-2592.jpg
+Chocolate bar|1 bar, 43 g|230|26|3|13||
+Choc Nut|2 pieces|90|10|2|5|peanut|
+Polvoron|1 piece|110|14|2|5||polvoron-2770.jpg
 Pastillas de leche|2 pieces|80|13|2|2|candy|pastillas-4017.jpg
 Yema|2 pieces|100|15|2|3.5|candy|yema-2475.jpg
 Taho|1 cup, 12 oz|250|46|9|3.5|soy tofu sago|taho-1255.jpg
+Skyflakes with tuna|1 sandwich, estimate|180|17|9|8||
+Cheese|1 slice|65|1|4|5|keso eden|
+Peanut butter|1 tablespoon|95|3.5|3.5|8||
+Ham and cheese sandwich|1 sandwich|320|30|17|14||
+Egg sandwich|1 sandwich|330|29|12|18||
+Tuna sandwich|1 sandwich|320|30|18|14||
+Chicken sandwich spread|1 sandwich|320|30|14|16||
 Clubhouse sandwich|1 whole|590|50|32|29||clubhouse-3486.jpg
 
 #dessert|Kakanin & sweets
 Halo-halo|1 tall glass|400|74|8|8|dessert|halo-halo-1630.jpg
+Leche flan|1 slice|220|31|6|8|dessert|leche-flan-1836.jpg
 Biko|1 slice|280|54|3|6|kakanin|biko-2684.jpg
 Bibingka|1 piece|330|50|7|11|kakanin|bibingka-4658.jpg
 Puto bumbong|2 pieces|300|54|3|8|kakanin|puto-bumbong-4204.jpg
@@ -628,6 +931,7 @@ Espasol|2 pieces|180|34|2|4|kakanin|espasol-3588.jpg
 Cassava cake|1 slice|280|44|3|10.5||cassava-cake-3303.jpg
 Ginataang bilo-bilo|1 bowl|330|57|3|10||bilo-bilo-2899.jpg
 Ube halaya|1/4 cup|180|30|2|6||ube-halaya-3445.jpg
+Buko pandan salad|1/2 cup|210|28|3|10||buko-pandan-2985.jpg
 Fruit salad, Filipino|1/2 cup|220|30|3|10||fruit-salad-3712.jpg
 Buko pie|1 slice|350|43|5|18||buko-pie-1573.jpg
 Egg pie|1 slice|290|38|7|12||egg-pie-2342.jpg
@@ -647,6 +951,7 @@ Ice scramble|1 cup|220|42|4|4|iskrambol|iskrambol-1741.jpg
 Water|1 glass|0|0|0|0|tubig|water-5646.jpg
 Calamansi juice, sweetened|1 glass|90|23|0.2|0|kalamansi|calamansi-juice-3544.jpg
 Buko juice|1 glass|45|9|1.7|0.5|coconut water|buko-juice-2638.jpg
+Mango shake|1 glass, 12 oz|230|47|3|4|mangga|mango-shake-1913.jpg
 Orange juice|1 glass|112|26|2|0.5||orange-juice-1941.jpg
 Cafe latte|1 medium, 16 oz|190|19|13|7|starbucks kape|latte-3013.jpg
 Mocha frappe|1 medium, 16 oz|400|62|6|15|starbucks kape|frappuccino-3705.jpg
