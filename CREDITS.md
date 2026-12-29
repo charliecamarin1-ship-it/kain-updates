@@ -26,6 +26,7 @@ Photos are from Wikimedia Commons, cropped to a square and resized.
 | [Kellogg's Corn Flakes, with milk.jpg](<https://commons.wikimedia.org/wiki/File:Kellogg%27s_Corn_Flakes,_with_milk.jpg>) | Th78blue | CC BY-SA 4.0 |
 | [Beef tapa with steamed rice and sliced tomato and cucumber.jpg](<https://commons.wikimedia.org/wiki/File:Beef_tapa_with_steamed_rice_and_sliced_tomato_and_cucumber.jpg>) | Efrenefren | CC BY-SA 4.0 |
 | [Tapsilog in saudi arabia.jpg](<https://commons.wikimedia.org/wiki/File:Tapsilog_in_saudi_arabia.jpg>) | Halil S. Mucaram Halil marx07 ( talk ) 18:26, 13 November 2012 (UTC) | CC BY 3.0 |
+| [Tapsilog in saudi arabia.jpg](<https://commons.wikimedia.org/wiki/File:Tapsilog_in_saudi_arabia.jpg>) | Halil S. Mucaram Halil marx07 ( talk ) 18:26, 13 November 2012 (UTC) | CC BY 3.0 |
 | [Soft-boiled-egg.jpg](<https://commons.wikimedia.org/wiki/File:Soft-boiled-egg.jpg>) | Amin | CC BY-SA 4.0 |
 | [Fried Egg 2.jpg](<https://commons.wikimedia.org/wiki/File:Fried_Egg_2.jpg>) | Matthew Murdoch | CC BY 2.0 |
 | [Scrambed eggs.jpg](<https://commons.wikimedia.org/wiki/File:Scrambed_eggs.jpg>) | Takeaway | CC BY-SA 3.0 |
@@ -80,6 +81,7 @@ Photos are from Wikimedia Commons, cropped to a square and resized.
 | [Puchero2.jpg](<https://commons.wikimedia.org/wiki/File:Puchero2.jpg>) | Rodriguín | Public domain |
 | [Pinapaitan.jpg](<https://commons.wikimedia.org/wiki/File:Pinapaitan.jpg>) | Chedlund808 | CC BY-SA 4.0 |
 | [Shawarma 2.jpg](<https://commons.wikimedia.org/wiki/File:Shawarma_2.jpg>) | Vis M | CC BY-SA 4.0 |
+| [Wagyu Steak Sandwich - half - Sapore AUD18.jpg](<https://commons.wikimedia.org/wiki/File:Wagyu_Steak_Sandwich_-_half_-_Sapore_AUD18.jpg>) | Alpha | CC BY-SA 2.0 |
 | [6284Ginisang Puso ng Saging at Pritong Bangus 03.jpg](<https://commons.wikimedia.org/wiki/File:6284Ginisang_Puso_ng_Saging_at_Pritong_Bangus_03.jpg>) | JFVelasquez Floro | CC0 |
 | [Daing na Bangus, June 2025.jpg](<https://commons.wikimedia.org/wiki/File:Daing_na_Bangus,_June_2025.jpg>) | Ralff Nestor Nacor | CC BY-SA 4.0 |
 | [Rellenong Bangus.jpg](<https://commons.wikimedia.org/wiki/File:Rellenong_Bangus.jpg>) | ChristianCelestial | CC BY-SA 4.0 |
@@ -141,6 +143,8 @@ Photos are from Wikimedia Commons, cropped to a square and resized.
 | [ARS cucumber.jpg](<https://commons.wikimedia.org/wiki/File:ARS_cucumber.jpg>) | Stephen Ausmus, USDA ARS | Public domain |
 | [Tomato je.jpg](<https://commons.wikimedia.org/wiki/File:Tomato_je.jpg>) | Softeis | CC BY-SA 3.0 |
 | [Iceberg lettuce in SB.jpg](<https://commons.wikimedia.org/wiki/File:Iceberg_lettuce_in_SB.jpg>) | en:User:Geographer | CC BY 1.0 |
+| [5395Balete Malunggay Longan leaves Common houseflies 39.jpg](<https://commons.wikimedia.org/wiki/File:5395Balete_Malunggay_Longan_leaves_Common_houseflies_39.jpg>) | Judgefloro | CC0 |
+| [Jicama-Jakarta.JPG](<https://commons.wikimedia.org/wiki/File:Jicama-Jakarta.JPG>) | Lord Mountbatten | CC BY-SA 3.0 |
 | [Caesar salad (2).jpg](<https://commons.wikimedia.org/wiki/File:Caesar_salad_(2).jpg>) | Geoff Peters from Vancouver, BC, Canada | CC BY 2.0 |
 | [Lakatan banana bunch (Philippines) 02.jpg](<https://commons.wikimedia.org/wiki/File:Lakatan_banana_bunch_(Philippines)_02.jpg>) | Obsidian Soul | CC0 |
 | [Ripe latundan bananas.jpg](<https://commons.wikimedia.org/wiki/File:Ripe_latundan_bananas.jpg>) | whologwhy | CC BY 2.0 |
@@ -352,6 +356,7 @@ Photos are from Wikimedia Commons, cropped to a square and resized.
 | [After The St. Patrick's Parade Late Lunch @ Lemon, Dawson Street, Dublin, Rep. Of Ireland A Fine Tradition! (6992614913).jpg](<https://commons.wikimedia.org/wiki/File:After_The_St._Patrick%27s_Parade_Late_Lunch_@_Lemon,_Dawson_Street,_Dublin,_Rep._Of_Ireland_A_Fine_Tradition!_(6992614913).jpg>) | \|\| UggBoy♥UggGirl \|\| PHOTO \|\| WORLD \|\| TRAVEL \|\| | CC BY 2.0 |
 | [Strawberry Delight Frappuccino.JPG](<https://commons.wikimedia.org/wiki/File:Strawberry_Delight_Frappuccino.JPG>) | ja:User:Sanjo | CC BY-SA 3.0 |
 | [Timbits (2897186453).jpg](<https://commons.wikimedia.org/wiki/File:Timbits_(2897186453).jpg>) | Mack Male from Edmonton, AB, Canada | CC BY-SA 2.0 |
+| [Shake Shack - August 2025 - Sarah Stierch 13.jpg](<https://commons.wikimedia.org/wiki/File:Shake_Shack_-_August_2025_-_Sarah_Stierch_13.jpg>) | Missvain | CC0 |
 | [Baconator.jpg](<https://commons.wikimedia.org/wiki/File:Baconator.jpg>) | The original uploader was KForce at English Wikipedia . | CC BY-SA 3.0 |
 | [Submarine sandwich with toppings and dijon mustard.jpg](<https://commons.wikimedia.org/wiki/File:Submarine_sandwich_with_toppings_and_dijon_mustard.jpg>) | jeffreyw | CC BY 2.0 |
 | [Hot Pot.jpg](<https://commons.wikimedia.org/wiki/File:Hot_Pot.jpg>) | Praneeth Thalla | CC BY-SA 4.0 |
@@ -402,6 +407,7 @@ Photos are from Wikimedia Commons, cropped to a square and resized.
 | [13-08-31-wien-redaktionstreffen-EuT-by-Bi-frie-168.jpg](<https://commons.wikimedia.org/wiki/File:13-08-31-wien-redaktionstreffen-EuT-by-Bi-frie-168.jpg>) | Bi-frie ( talk ) | CC BY 3.0 |
 | [RenoLiverSpread.jpg](<https://commons.wikimedia.org/wiki/File:RenoLiverSpread.jpg>) | Markoolio97 | CC0 |
 | [16-07-2017 Can of Sardines, Alva, Portugal.JPG](<https://commons.wikimedia.org/wiki/File:16-07-2017_Can_of_Sardines,_Alva,_Portugal.JPG>) | Kolforn ( Kolforn ) I'd appreciate if you could mail me (Kolforn@gmail.com) if you want to use this picture out of the W | CC BY-SA 4.0 |
+| [Tuna Casserole2.jpg](<https://commons.wikimedia.org/wiki/File:Tuna_Casserole2.jpg>) | B.D.'s world | CC BY-SA 2.0 |
 | [Lucky Me! Pancit Canton instant noodles (Philippines).jpg](<https://commons.wikimedia.org/wiki/File:Lucky_Me!_Pancit_Canton_instant_noodles_(Philippines).jpg>) | Obsidian Soul | CC0 |
 | [Yakisoba - 01.jpg](<https://commons.wikimedia.org/wiki/File:Yakisoba_-_01.jpg>) | Quercus acuta | CC BY-SA 4.0 |
 | [Indomie Mie Goreng Iga Penyet 1.JPG](<https://commons.wikimedia.org/wiki/File:Indomie_Mie_Goreng_Iga_Penyet_1.JPG>) | Gunawan Kartapranata | CC BY-SA 3.0 |
@@ -421,6 +427,7 @@ Photos are from Wikimedia Commons, cropped to a square and resized.
 | [El Coyote Market & Deli - February 2023 - Sarah Stierch 02.jpg](<https://commons.wikimedia.org/wiki/File:El_Coyote_Market_%26_Deli_-_February_2023_-_Sarah_Stierch_02.jpg>) | Missvain | CC BY 4.0 |
 | [BrezelnSalz02 (cropped).JPG](<https://commons.wikimedia.org/wiki/File:BrezelnSalz02_(cropped).JPG>) | Sundar1 | CC BY-SA 3.0 |
 | [Arare rice crackers-0415.jpg](<https://commons.wikimedia.org/wiki/File:Arare_rice_crackers-0415.jpg>) | Raimond Spekking | CC BY-SA 4.0 |
+| [Air fried masala green peas.JPG](<https://commons.wikimedia.org/wiki/File:Air_fried_masala_green_peas.JPG>) | Dixitkedar | CC BY-SA 4.0 |
 | [Mixed nuts small white1.jpg](<https://commons.wikimedia.org/wiki/File:Mixed_nuts_small_white1.jpg>) | User:Melchoir | CC BY-SA 3.0 |
 | [Seaweed flavored crispy peanuts.jpg](<https://commons.wikimedia.org/wiki/File:Seaweed_flavored_crispy_peanuts.jpg>) | Fumikas Sagisavas | CC0 |
 | [Roasted Peanuts with shell.jpg](<https://commons.wikimedia.org/wiki/File:Roasted_Peanuts_with_shell.jpg>) | Sanjay Acharya | CC BY-SA 4.0 |
@@ -430,5 +437,6 @@ Photos are from Wikimedia Commons, cropped to a square and resized.
 | [Saltine-Crackers.JPG](<https://commons.wikimedia.org/wiki/File:Saltine-Crackers.JPG>) | Evan-Amos | Public domain |
 | [Picknick sticks, black and white split (13405981225).jpg](<https://commons.wikimedia.org/wiki/File:Picknick_sticks,_black_and_white_split_(13405981225).jpg>) | Bodo | CC BY 2.0 |
 | [Akbar Mashti.JPG](<https://commons.wikimedia.org/wiki/File:Akbar_Mashti.JPG>) | IDangerMouse | Public domain |
+| [Chocolate mochi snack cake - 16738691000.jpg](<https://commons.wikimedia.org/wiki/File:Chocolate_mochi_snack_cake_-_16738691000.jpg>) | Joy | CC BY 2.0 |
 | [Galleta María.jpg](<https://commons.wikimedia.org/wiki/File:Galleta_Mar%C3%ADa.jpg>) | Diádoco , Bucephala | CC BY-SA 3.0 |
 | [2016 1129 Turin Grissini.jpg](<https://commons.wikimedia.org/wiki/File:2016_1129_Turin_Grissini.jpg>) | Takeaway | CC BY-SA 4.0 |

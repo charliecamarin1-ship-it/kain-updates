@@ -19,6 +19,21 @@ Pancake|1 piece, medium|175|22|5|7.5|hotcake|pancake-6152.jpg
 Corn flakes with milk|1 bowl|230|38|9|5|cereal|corn-flakes-3717.jpg
 
 #shirataki|Shirataki rice
+Mr. Squirrel shirataki rice, original|100 g cooked|116|24.4|2|0|konjac dried white mister squirel|
+Mr. Squirrel shirataki rice, original, 1 cup|1 cup, about 150 g cooked|174|36.6|3|0|konjac dried white mister squirel|
+Mr. Squirrel shirataki rice with chia seeds|100 g cooked|140|24.8|4.4|2.8|konjac dried mister squirel 2 in 1|
+Mr. Squirrel black shirataki rice|100 g cooked, estimate|116|25.5|2|0.5|konjac dried mister squirel|
+Mr. Squirrel black shirataki rice, uncooked|100 g dry|356|78.2|6.1|1.5|konjac dried mister squirel|
+Luxe Slim Konjac Zero shirataki rice|100 g cooked|92|20|1|0|konjac dried|
+Nutrifam Magic Rice, dry shirataki|25 g dry|80|20|1|0|konjac dried|
+Nutrifam Magic Rice, cooked|100 g cooked, estimate|128|32|1.6|0|konjac dried shirataki|
+Nutrifam shirataki rice, wet|100 g drained|25|6|0|0|konjac|
+Diva Organics shirataki rice, wet|100 g drained|5|1|0|0|konjac|
+Zenfiber dry shirataki rice|50 g serving|28|7|0|0|konjac dried|
+Brown Bear dry shirataki rice|100 g, label value|116|22|2|0|konjac dried|
+Dried shirataki rice, any brand|100 g cooked|116|24.4|2|0|konjac|
+Wet shirataki rice, any brand|100 g drained|10|3|0|0|konjac miracle rice|
+Wet shirataki rice, any brand, 1 pack|1 pack, 200 g|20|6|0|0|konjac miracle rice|
 Shirataki noodles, wet|1 pack, 200 g|20|6|0|0|konjac|shirataki-noodles-2006.jpg
 
 #black|Black rice
@@ -34,6 +49,7 @@ Black rice champorado|1 bowl|300|60|6|4|chocolate porridge|champorado-5312.jpg
 
 #breakfast|Silog & eggs
 Tapsilog|1 plate|760|72|38|35|beef tapa sinangag itlog|tapsilog-6247.jpg
+Longsilog|1 plate|780|76|29|40|longganisa sinangag itlog|longsilog-3097.jpg
 Hotsilog|1 plate|660|70|22|32|hotdog sinangag itlog|hotsilog-3097.jpg
 Boiled egg|1 egg|72|0.4|6.3|5|itlog nilaga|boiled-egg-2241.jpg
 Fried egg|1 egg|90|0.4|6.3|7|itlog sunny side up|fried-egg-1688.jpg
@@ -107,6 +123,7 @@ Beef papaitan|1 bowl|230|5|25|12|kambing goat baka ulam|papaitan-1838.jpg
 Beef giniling|1 cup|310|12|24|18|ground beef baka ulam|giniling-2512.jpg
 Beef with broccoli|1 cup|280|12|24|15|baka|beef-broccoli-2701.jpg
 Beef sinigang|1 bowl|310|13|26|17|baka ulam|sinigang-3128.jpg
+Beef steak, grilled|150 g|375|0|39|24|baka|steak-4321.jpg
 Beef shawarma|1 wrap|420|38|21|20|pita|shawarma-1711.jpg
 Kalderetang kambing|1 cup|320|13|29|17|goat ulam|caldereta-2804.jpg
 
@@ -176,6 +193,8 @@ Carrots, raw|1 medium|25|6|0.6|0.1|gulay karot|carrots-3821.jpg
 Cucumber|1 cup|16|4|0.7|0.1|pipino gulay|cucumber-1925.jpg
 Tomato|1 medium|22|5|1|0.2|kamatis gulay|tomato-1676.jpg
 Lettuce|1 cup|6|1|0.5|0.1|litsugas gulay|lettuce-2716.jpg
+Malunggay, cooked|1 cup|25|5|2|0.4|moringa gulay|malunggay-5788.jpg
+Singkamas|1 cup|46|11|1|0.1|jicama turnip|singkamas-2041.jpg
 Caesar salad with dressing|1 bowl|330|14|9|27|gulay|caesar-2112.jpg
 
 #fruit|Fruit
@@ -386,7 +405,7 @@ Subway tuna, 6 inch|1 sandwich|430|39|19|22||subway-5719.jpg
 Subway chicken teriyaki, 6 inch|1 sandwich|330|50|24|4||subway-5719.jpg
 Subway Italian BMT, 6 inch|1 sandwich|390|40|19|17||subway-5719.jpg
 Subway cookie|1 piece|210|30|2|10|chocolate chip|cookie-2423.jpg
-Shake Shack ShackBurger|1 burger|500|26|29|30|beef|
+Shake Shack ShackBurger|1 burger|500|26|29|30|beef|shackburger-4288.jpg
 Shake Shack crinkle fries|1 serving|470|63|6|22|french|fries-1848.jpg
 Zark's Jawbreaker burger|1 burger, estimate|1450|60|85|96|beef giant|
 8Cuts classic burger|1 burger, estimate|620|40|32|37|beef|burger-2034.jpg
@@ -487,7 +506,7 @@ Yogurt drink|1 bottle, 200 ml|150|28|5|2|dutch mill|
 Fruit yogurt cup|1 cup, 125 g|120|20|5|2.5|nestle|
 Nestle Fitnesse or Special K with milk|1 bowl|210|38|9|2.5|cereal|
 Koko Krunch with milk|1 bowl|230|39|8|5|cereal milo|
-Quaker instant oatmeal, flavored|1 pack, 40 g|155|29|4|2.5|oats|
+Quaker instant oatmeal, flavored|1 pack, 40 g|155|29|4|2.5|oats|snack-cake-3957.jpg
 Energen|1 sachet, 40 g|170|28|4|4.5|cereal drink|
 Bear Brand powdered milk|1 glass, 33 g powder|160|18|6|7|gatas|
 Ensure or adult milk|1 glass|230|32|9|7.5|gatas|
@@ -633,13 +652,13 @@ Young's Town Sardines, tomato sauce|1 can, 155 g|119|2|16.5|4.1|canned @label|sa
 555 Sardines, tomato sauce|1 can, 155 g|150|6|16|6.5|canned|sardines-brand-4005.jpg
 Master Sardines, tomato sauce|1 can, 155 g|150|6|16|6.5|canned|sardines-brand-4005.jpg
 Saba mackerel or squid, canned|1 can, 155 g|210|2|24|11.5|canned|
-Century Tuna Flakes in Oil|56 g|100|2|7|7|canned @label|
-Century Tuna Lite, in oil|56 g|90|8|9|2.5|canned|
-Century Tuna, hot and spicy|56 g|90|2|8|5.5|canned|
-Century Tuna Flakes in Water|56 g|50|1|11|0.4|canned|
-555 Tuna Flakes in Oil|100 g|120|2|14|6|canned @label|
-555 Tuna, adobo or caldereta|1 can, 155 g|190|11|18|8|canned|
-San Marino Corned Tuna|1 can, 150 g|230|5|24|12.5|canned|
+Century Tuna Flakes in Oil|56 g|100|2|7|7|canned @label|tuna-brand-2228.jpg
+Century Tuna Lite, in oil|56 g|90|8|9|2.5|canned|tuna-brand-2228.jpg
+Century Tuna, hot and spicy|56 g|90|2|8|5.5|canned|tuna-brand-2228.jpg
+Century Tuna Flakes in Water|56 g|50|1|11|0.4|canned|tuna-brand-2228.jpg
+555 Tuna Flakes in Oil|100 g|120|2|14|6|canned @label|tuna-brand-2228.jpg
+555 Tuna, adobo or caldereta|1 can, 155 g|190|11|18|8|canned|tuna-brand-2228.jpg
+San Marino Corned Tuna|1 can, 150 g|230|5|24|12.5|canned|tuna-brand-2228.jpg
 Purefoods Chunkee Corned Beef|56 g|115|1|12|7|canned|corned-brand-2411.jpg
 Pork and beans|1/2 cup|130|25|6|1|canned hunts ram|
 Whole corn kernels, canned|1/2 cup|80|17|2|0.8|del monte mais|
@@ -852,7 +871,7 @@ Moby caramel puffs|30 g|140|23|1|5|nutri snack chocolate chips|
 Snacku rice crackers|30 g|145|20|1.5|6.5|vegetable chips|rice-cracker-2876.jpg
 Lala fish crackers|30 g|150|19|1|8|chips kropek|kropek-2404.jpg
 Kropek, cooked|1 cup, about 20 g|105|12|1|6|prawn crackers fried|kropek-2404.jpg
-Muncher green peas|30 g|135|16|5|5.5|snack|
+Muncher green peas|30 g|135|16|5|5.5|snack|fried-peas-3224.jpg
 Ding Dong mixed nuts|1 small pack, 30 g|155|13|5|9.5|mani cornick green peas|mixed-nuts-2997.jpg
 Nagaraya cracker nuts|30 g|150|15|4|8|mani peanuts garlic adobo|cracker-nuts-3892.jpg
 Growers peanuts|30 g|180|6|8|15|mani garlic|peanut-snack-3343.jpg
@@ -872,11 +891,11 @@ Rebisco cream sandwich|1 pack, 32 g|155|22|2|6.5|biscuit peanut butter chocolate
 Combi or Choco Mucho wafer|1 bar, 32 g|165|20|2|8.5|chocolate rebisco|wafer-bar-1840.jpg
 Presto Creams, peanut butter|1 pack, 30 g|145|20|2.5|6|biscuit sandwich|
 Hansel crackers, plain|1 pack, 28 g|130|19|2|5|biscuit|soda-cracker-2292.jpg
-Fudgee Barr, chocolate|1 bar, 42 g|180|22|2|9|cake cupcake|
+Fudgee Barr, chocolate|1 bar, 42 g|180|22|2|9|cake cupcake|snack-cake-3957.jpg
 Lemon Square Cheesecake|1 piece, 30 g|115|16|2|4.5|cake|
-Lemon Square Whatta Tops|1 piece, 35 g|145|20|1.5|6.5|cupcake cake|
+Lemon Square Whatta Tops|1 piece, 35 g|145|20|1.5|6.5|cupcake cake|snack-cake-3957.jpg
 Dowee Donut|1 piece, 44 g|190|25|2|9|cake chocolate|
-Quake Overload|1 piece, 30 g|130|18|1.5|6|cake|
+Quake Overload|1 piece, 30 g|130|18|1.5|6|cake|snack-cake-3957.jpg
 Inipit, Lemon Square|1 piece, 32 g|120|18|2|4.5|cake custard|
 Stick-O wafer sticks|4 pieces, 25 g|120|18|1|5|chocolate|wafer-stick-5080.jpg
 Beng-Beng|1 bar, 26 g|135|16|1.5|7|chocolate wafer|wafer-bar-1840.jpg
